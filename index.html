@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air vs water course</title>
+<meta name="claude:search" content="A guided physics course for class 8 in simple English with German help, about temperature and thermal energy. Students heat air and water in test tubes, sort hypotheses with drag and drop, run particle simulations, explore hot water on skin and a sauna riddle, and solve puzzles in a profi zone. Parts unlock one after another, with sentence starters for notes. Like an interactive worksheet or online lab course.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#1a1d21,#eef0f2);--mut:light-dark(#57606b,#a7afb9);--card:light-dark(#f1f4f7,#1c2024);--line:light-dark(#d6dce3,#343b43);--fl:light-dark(#e2520f,#ff7a3d);--hd:light-dark(#b93d0a,#6e2507);--wa:light-dark(#1666cc,#5aa2ff);--ok:light-dark(#0f7f55,#3fcf8e);--bad:light-dark(#cc2b2b,#ff6b6b);--de:light-dark(#7a4600,#ffc46b);--deb:light-dark(#fff3dc,#2a2114);--yel:#f5b400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Lexend,system-ui,sans-serif;line-height:1.1;margin:0 0 .45em;font-weight:700}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,.w:focus-visible,.chip:focus-visible,.zone:focus-visible{outline:3px solid var(--fl);outline-offset:2px}
+.btn{background:var(--fl);border-color:var(--fl);color:#fff;font-weight:700}
+.de{display:none;color:var(--de);background:var(--deb);border-left:4px solid var(--de);padding:6px 10px;border-radius:6px;margin:4px 0 10px;font-size:16px}
+.lv3 .de,.open .de{display:block}
+.w{border-bottom:2px dotted var(--fl);cursor:help}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="lv1">
+
+<style>
+header{background:var(--hd);color:#fff}
+.hwrap,.lv{max-width:1000px;margin:0 auto;padding:18px max(16px,4vw) 8px;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+#logo{background:#ffffff22;border:0;width:60px;height:60px;padding:6px;border-radius:16px;flex:none}
+header h1{font-size:clamp(26px,5vw,46px);margin:0;color:#fff}
+.ht{flex:1 1 300px}
+.ht p{margin:4px 0 0;color:#ffe2d2}
+#notes-btn{background:#fff;color:var(--hd);border-color:#fff;font-weight:700}
+.lv{padding-top:4px;padding-bottom:18px;gap:8px}
+.lv>span{font-weight:700;margin-right:4px}
+.lv button{background:#ffffff18;color:#fff;border-color:#ffffff66;display:flex;flex-direction:column;align-items:center;line-height:1.15;padding:6px 14px}
+.lv button small{font-size:13px;opacity:.9}
+.lv button[aria-pressed=true]{background:#fff;color:var(--hd);border-color:#fff}
+.lv p{width:100%;margin:0;color:#ffe2d2;font-size:15px}
+#steps{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+#steps .in{max-width:1000px;margin:0 auto;padding:8px max(16px,4vw);display:flex;gap:6px;overflow-x:auto}
+#steps button{flex:none;display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px}
+#steps button[aria-current=true]{background:var(--fl);color:#fff;border-color:var(--fl)}
+#steps button:disabled{opacity:.5;cursor:not-allowed}
+.n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--line);color:var(--ink);font-size:14px}
+#steps button.ok .n{background:var(--ok);color:#fff}
+#steps .lock{display:none;width:16px;height:16px}
+#steps button:disabled .lock{display:inline}
+</style>
+<header>
+  <div class="hwrap">
+    <button id="logo" aria-label="Physics lab logo">
+      <svg viewBox="0 0 48 48" width="48" height="48"><rect x="19" y="4" width="10" height="30" rx="5" fill="#fff"/><circle cx="24" cy="36" r="9" fill="#fff"/><rect x="22" y="14" width="4" height="22" fill="#ff5a1f"/><circle cx="24" cy="36" r="6" fill="#ff5a1f"/><path d="M38 20c4 5 4 10 0 12-4-2-4-7 0-12z" fill="#ffd24a"/></svg>
+    </button>
+    <div class="ht">
+      <h1>Air vs. water: who gets hotter?</h1>
+      <p>Physics · Class 8 · Temperature and thermal energy &nbsp;·&nbsp; Physik Klasse 8 · Temperatur und thermische Energie</p>
+    </div>
+    <button id="notes-btn">My notes · Meine Notizen</button>
+  </div>
+  <div class="lv" role="group" aria-label="Language help">
+    <span>Language help · Sprachhilfe:</span>
+    <button data-lv="1" aria-pressed="true">Level 1 <small>Wörter</small></button>
+    <button data-lv="2" aria-pressed="false">Level 2 <small>Satzgruppen</small></button>
+    <button data-lv="3" aria-pressed="false">Level 3 <small>Alles auf Deutsch</small></button>
+    <p id="lvinfo">Tap the <u>underlined</u> words to see the German word. · Tippe auf unterstrichene Wörter für die deutsche Übersetzung.</p>
+  </div>
+</header>
+<nav id="steps" aria-label="Course parts">
+  <div class="in">
+    <button data-p="1"><span class="n">1</span>Experiment<svg class="lock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button data-p="2"><span class="n">2</span>Hypotheses<svg class="lock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button data-p="3"><span class="n">3</span>Explanation<svg class="lock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button data-p="4"><span class="n">4</span>Hot water &amp; sauna<svg class="lock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button data-p="5"><span class="n">5</span>Profi zone<svg class="lock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</nav>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:8px max(16px,4vw) 110px}
+.phead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:22px 0 16px}
+.pnum{background:var(--fl);color:#fff;font:700 15px Lexend,sans-serif;padding:5px 14px;border-radius:99px}
+.phead h2{font-size:clamp(30px,5vw,46px);margin:0}
+.sub{color:var(--mut);margin:0;width:100%}
+.task{background:var(--card);border-radius:18px;padding:18px clamp(14px,3vw,26px);margin:0 0 16px}
+.task h3{font-size:22px}
+.task>p:last-child{margin-bottom:0}
+.detog{float:right;display:none;min-height:38px;padding:4px 10px;margin:0 0 8px 10px;font-size:14px;font-weight:700;border-color:var(--de);color:var(--de);background:var(--bg)}
+.lv2 .detog{display:inline-block}
+.open>.detog{background:var(--de);color:var(--bg)}
+.isdone>h3::after,.isdone>h4::after{content:" ✓";color:var(--ok)}
+.note .starter{font-weight:700;margin:6px 0 4px;color:var(--wa)}
+textarea,input[type=text],input[type=password]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:76px;resize:vertical}
+.finish-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin:26px 0 0;padding-top:18px;border-top:2px dashed var(--line)}
+.finish{font-size:18px;padding:12px 22px}
+.missing{flex:1 1 260px;color:var(--bad)}
+.missing ul{margin:4px 0 0;padding-left:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;align-items:start}
+/* drag & drop */
+.pool{display:flex;flex-wrap:wrap;gap:8px;min-height:58px;padding:10px;border:2px dashed var(--line);border-radius:12px;margin:10px 0}
+.chip{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--wa);border-radius:10px;padding:8px 12px;font-weight:700;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;max-width:100%;line-height:1.3}
+.chip .de{padding:0;border:0;background:none;font-size:14px;margin:2px 0 0;font-weight:400}
+.chip.sel{box-shadow:0 0 0 4px var(--fl)}
+.chip.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--bg))}
+.chip.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--bg));animation:shake .35s}
+.chip.lifted{opacity:.3}
+.ghost{position:fixed;z-index:60;pointer-events:none;box-shadow:0 10px 26px #0005;transform:rotate(-2deg)}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.zone{border:2px dashed var(--wa);border-radius:12px;padding:10px;min-height:96px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.zone .zl{font-family:Lexend,sans-serif}
+.zone .zl+.de{margin:0 0 4px}
+.zone.hl{background:color-mix(in srgb,var(--wa) 14%,var(--bg))}
+.zone.gap{display:inline-flex;flex-direction:row;align-items:center;min-width:104px;min-height:46px;vertical-align:middle;padding:2px;margin:3px 2px;border-radius:10px}
+.gap .chip{padding:5px 10px}
+.cloze{line-height:2.5;font-size:18px}
+.ord{display:flex;gap:10px;align-items:center;margin:6px 0}
+.ord .num{font:700 20px Lexend,sans-serif;color:var(--wa);width:28px;flex:none}
+.ord .zone.gap{display:flex;flex:1;margin:0}
+.ddbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.fb{font-weight:700;flex:1 1 220px}
+.fb .ok{color:var(--ok)}.fb .no{color:var(--bad)}
+.solve{display:none;border-style:dashed}
+.teacher .solve{display:inline-block}
+.dd.solved .chip{cursor:default}
+/* multiple choice */
+.opts{display:grid;gap:8px;margin:12px 0}
+.opt{text-align:left;font-weight:700;background:var(--bg)}
+.opt .de{font-weight:400;margin:2px 0 0;padding:0;border:0;background:none}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--bg))}
+.opt.bad{border-color:var(--bad);opacity:.75}
+.opt.pick{border-color:var(--fl);background:color-mix(in srgb,var(--fl) 12%,var(--bg))}
+.mc .explain,.mc .hint{display:none;border-left:5px solid var(--ok);padding:4px 0 4px 12px;margin-top:8px}
+.mc .hint{border-color:var(--bad)}
+.mc.solved .explain{display:block}
+.mc.tried:not(.solved) .hint{display:block}
+.sol .opt[data-ok]{outline:3px dashed var(--ok);outline-offset:2px}
+.copy{border:3px dashed var(--fl)!important;position:relative}
+.task.copy{background:light-dark(#fff4ec,#26180f)}
+.proto{background:light-dark(#ffe6d4,#341c0c)!important}
+.cbadge{display:inline-flex;align-items:center;gap:6px;background:var(--fl);color:#fff;font:700 14px Lexend,sans-serif;padding:4px 10px 4px 6px;border-radius:8px;margin:0 0 10px}
+.cbadge svg{width:22px!important;height:22px!important;flex:none;display:inline!important;margin:0!important}
+.sketch .cbadge{margin:4px 0 6px 4px}
+.callout{border-left:6px solid var(--fl);padding:10px 14px;background:var(--bg);border-radius:8px;margin:10px 0}
+</style>
+
+<main id="main">
+
+<!-- ======================= PART 1 ======================= -->
+<style>
+.sketch{margin:0;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:10px}
+.sketch>svg{width:100%;height:auto;display:block}
+.sketch figcaption{font-size:15px;color:var(--mut);padding:4px 6px 0}
+.sk-g{fill:none;stroke:var(--ink);stroke-width:3}
+.sk-t{fill:var(--ink);font:700 15px "Atkinson Hyperlegible",sans-serif}
+.sk-d{fill:var(--mut);font:14px "Atkinson Hyperlegible",sans-serif}
+.sk-l{stroke:var(--mut);stroke-width:1.5}
+.steps-list li{margin:0 0 6px}
+.safety{border:3px solid var(--bad);background:var(--bg)}
+.safety h3{color:var(--bad)}
+.timer{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px}
+#tm-disp{font:700 44px Lexend,sans-serif;min-width:120px;font-variant-numeric:tabular-nums}
+#tm-next{color:var(--mut);flex:1 1 200px}
+.tscroll{overflow-x:auto}
+.ttab{border-collapse:collapse;width:100%;min-width:560px}
+.ttab th,.ttab td{padding:6px;text-align:center;border-bottom:1px solid var(--line)}
+.ttab th:first-child,.ttab td:first-child{text-align:left}
+.ttab input{width:74px;text-align:center;padding:8px 4px}
+.ttab .now{background:color-mix(in srgb,var(--fl) 22%,transparent)}
+.dT{font-weight:700;font-size:18px}
+.cmp{display:grid;gap:8px;margin-top:14px}
+.cmp div{display:grid;grid-template-columns:90px 1fr 80px;gap:10px;align-items:center}
+.cmp i{display:block;height:20px;border-radius:6px;width:0;transition:width .4s}
+.checks{list-style:none;padding:0;margin:10px 0}
+.checks li{background:var(--bg);border-radius:10px;padding:10px 12px;margin:0 0 8px}
+.checks label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.checks input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--ok)}
+.checks .de{margin:6px 0 0 36px}
+</style>
+<section class="part" data-p="1" hidden>
+  <div class="phead"><span class="pnum">Part 1</span><h2>The experiment</h2><p class="sub">Teil 1 · Das Experiment</p></div>
+
+  <div class="grid2">
+    <figure class="sketch copy">
+      <svg viewBox="140 12 440 318" role="img" aria-label="Sketch: two test tubes over two tealights. Left tube: air. Right tube: one quarter water. A thermometer in each tube.">
+        
+        
+        
+        
+        <!-- water -->
+        <path d="M422 212 H458 V240 A18 18 0 0 1 422 240 Z" fill="var(--wa)" opacity=".55"/>
+        <!-- tubes -->
+        <path class="sk-g" d="M180 70 V240 A20 20 0 0 0 220 240 V70"/><path class="sk-g" d="M172 70 H228"/>
+        <path class="sk-g" d="M420 70 V240 A20 20 0 0 0 460 240 V70"/><path class="sk-g" d="M412 70 H468"/>
+        <!-- thermometers -->
+        <rect x="195" y="22" width="10" height="214" rx="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><circle cx="200" cy="240" r="7" fill="#e2401a"/><rect x="198" y="170" width="4" height="66" fill="#e2401a"/>
+        <rect x="435" y="22" width="10" height="214" rx="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><circle cx="440" cy="240" r="7" fill="#e2401a"/><rect x="438" y="190" width="4" height="46" fill="#e2401a"/>
+        <!-- flames + tealights -->
+        <g id="tl1"><path d="M200 266 C212 284 211 298 200 301 C189 298 188 284 200 266Z" fill="#ff8a1f"/><path d="M200 280 C205 289 205 296 200 298 C195 296 195 289 200 280Z" fill="#ffd84a"/><line x1="200" y1="300" x2="200" y2="307" stroke="var(--ink)" stroke-width="2"/><rect x="166" y="307" width="68" height="16" fill="#cfd6de" stroke="var(--ink)" stroke-width="2"/><ellipse cx="200" cy="307" rx="34" ry="6" fill="#f4f1ea" stroke="var(--ink)" stroke-width="2"/></g>
+        <use href="#tl1" x="240"/>
+        <!-- labels -->
+        <text class="sk-t" x="232" y="150">air</text><text class="sk-d" x="232" y="168">Luft</text>
+        <text class="sk-t" x="472" y="232">water</text><text class="sk-d" x="472" y="250">Wasser</text>
+        <text class="sk-t" x="472" y="86">test tube</text><text class="sk-d" x="472" y="104">Reagenzglas</text>
+        <text class="sk-t" x="214" y="34">thermometer</text><text class="sk-d" x="214" y="52">Thermometer</text>
+        <text class="sk-t" x="320" y="296" text-anchor="middle">tealight</text><text class="sk-d" x="320" y="314" text-anchor="middle">Teelicht</text>
+        <line class="sk-l" x1="282" y1="302" x2="238" y2="312"/><line class="sk-l" x1="358" y1="302" x2="402" y2="312"/>
+        
+        <path class="sk-l" d="M410 212 H404 V260 H410"/><text class="sk-t" x="398" y="241" text-anchor="end">25 %</text>
+      </svg>
+      <figcaption>Setup · Versuchsaufbau – draw this sketch on your worksheet (Part 1).</figcaption>
+    </figure>
+
+    <div>
+      <div class="task tb">
+        <h3>Summer at the lake</h3>
+        <p>It is a hot day. The {air|Luft} is 30 °C, but the water still feels cold. Air and water {warm up|erwärmen sich} in different ways. Today you {find out|herausfinden} why!</p>
+        <p class="de">Es ist ein heißer Tag. Die Luft hat 30 °C, aber das Wasser fühlt sich noch kalt an. Luft und Wasser erwärmen sich unterschiedlich. Heute findest du heraus, warum!</p>
+      </div>
+      <div class="task tb">
+        <h3>Your task</h3>
+        <p>Heat air and water with the same {heat source|Wärmequelle} for one minute. {Measure|Miss} how much the temperature {changes|sich ändert}. Which one gets hotter?</p>
+        <p class="de">Erhitze Luft und Wasser eine Minute lang mit der gleichen Wärmequelle. Miss, wie stark sich die Temperatur ändert. Was wird heißer?</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="task tb">
+    <h3>How to do it</h3>
+    <ol class="steps-list">
+      <li>Fill one test tube {one quarter|zu einem Viertel} (25 %) with water. The other test tube stays empty – it is full of air.</li>
+      <li>Put one thermometer into each test tube. Read the {start temperature|Anfangstemperatur}.</li>
+      <li>Light the two tealights.</li>
+      <li>Hold both test tubes {at the same time|gleichzeitig} over the flames – at the same {height|Höhe}. Hold them at the {top end|oberes Ende}.</li>
+      <li>Start the timer below. {Read|Ablesen} both temperatures every 15 seconds for one minute.</li>
+    </ol>
+    <ol class="steps-list de">
+      <li>Fülle ein Reagenzglas zu einem Viertel (25 %) mit Wasser. Das andere Reagenzglas bleibt leer – es ist mit Luft gefüllt.</li>
+      <li>Stecke in jedes Reagenzglas ein Thermometer. Lies die Anfangstemperatur ab.</li>
+      <li>Zünde die beiden Teelichter an.</li>
+      <li>Halte beide Reagenzgläser gleichzeitig über die Flammen – in gleicher Höhe. Halte sie am oberen Ende fest.</li>
+      <li>Starte unten den Timer. Lies beide Temperaturen eine Minute lang alle 15 Sekunden ab.</li>
+    </ol>
+  </div>
+
+  <div class="task tb safety">
+    <h3>Safety first!</h3>
+    <p>Never point the {opening|Öffnung} of a test tube at a person. Hold the test tubes only at the top end. The lower part of the glass gets hot – don't touch it!</p>
+    <p class="de">Richte die Öffnung eines Reagenzglases nie auf eine Person. Halte die Reagenzgläser nur am oberen Ende. Der untere Teil des Glases wird heiß – fass ihn nicht an!</p>
+  </div>
+
+  <div class="task tb req copy" data-k="table" data-need="Measure start and end temperatures · Anfangs- und Endtemperaturen messen">
+    <h3>Measure</h3>
+    <p>Start the timer when you hold the tubes over the flames. You hear a {beep|Piepton} every 15 seconds. Write the temperatures in the table.</p>
+    <p class="de">Starte den Timer, wenn du die Gläser über die Flammen hältst. Alle 15 Sekunden hörst du einen Piepton. Trage die Temperaturen in die Tabelle ein.</p>
+    <div class="timer">
+      <div id="tm-disp">0:00</div>
+      <button class="btn" id="tm-go">Start timer</button>
+      <button id="tm-reset">Reset</button>
+      <span id="tm-next">Next reading: 0 s</span>
+    </div>
+    <div class="tscroll">
+      <table class="ttab">
+        <thead><tr><th>Temperature in °C</th><th data-c="0">0 s</th><th data-c="15">15 s</th><th data-c="30">30 s</th><th data-c="45">45 s</th><th data-c="60">60 s</th><th>Change ΔT</th></tr></thead>
+        <tbody>
+          <tr><td><b>Air</b> · Luft</td><td data-c="0"><input type="text" inputmode="decimal" id="t-a-0" aria-label="air 0 s"></td><td data-c="15"><input type="text" inputmode="decimal" id="t-a-15" aria-label="air 15 s"></td><td data-c="30"><input type="text" inputmode="decimal" id="t-a-30" aria-label="air 30 s"></td><td data-c="45"><input type="text" inputmode="decimal" id="t-a-45" aria-label="air 45 s"></td><td data-c="60"><input type="text" inputmode="decimal" id="t-a-60" aria-label="air 60 s"></td><td class="dT" id="d-a">–</td></tr>
+          <tr><td><b>Water</b> · Wasser</td><td data-c="0"><input type="text" inputmode="decimal" id="t-w-0" aria-label="water 0 s"></td><td data-c="15"><input type="text" inputmode="decimal" id="t-w-15" aria-label="water 15 s"></td><td data-c="30"><input type="text" inputmode="decimal" id="t-w-30" aria-label="water 30 s"></td><td data-c="45"><input type="text" inputmode="decimal" id="t-w-45" aria-label="water 45 s"></td><td data-c="60"><input type="text" inputmode="decimal" id="t-w-60" aria-label="water 60 s"></td><td class="dT" id="d-w">–</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cmp">
+      <div><b>Air</b><span><i id="bar-a" style="background:var(--fl)"></i></span><span id="bv-a"></span></div>
+      <div><b>Water</b><span><i id="bar-w" style="background:var(--wa)"></i></span><span id="bv-w"></span></div>
+    </div>
+  </div>
+
+  <div class="task tb safety req" data-k="tidy" data-need="Tidy up · Aufräumen">
+    <h3>Tidy up</h3>
+    <p>When you have finished measuring:</p>
+    <ol class="steps-list">
+      <li>Blow out the tealights.</li>
+      <li>{Pour away|Gieße aus} the water.</li>
+      <li>Put both test tubes on the {teacher's desk|Lehrertisch} at the front.</li>
+    </ol>
+    <p><b>Careful: the test tubes can still be hot!</b> Hold them only at the top end.</p>
+    <div class="de"><p style="margin:0">Wenn du mit dem Messen fertig bist:</p><ol style="margin:4px 0"><li>Puste die Teelichter aus.</li><li>Gieße das Wasser aus.</li><li>Lege beide Reagenzgläser vorne auf den Lehrertisch.</li></ol><p style="margin:0"><b>Vorsicht: Die Reagenzgläser können noch heiß sein!</b> Halte sie nur am oberen Ende.</p></div>
+    <ul class="checks"><li><label><input type="checkbox" id="c5"><span><b>Done!</b> We have tidied up. · Erledigt! Wir haben aufgeräumt.</span></label></li></ul>
+  </div>
+
+  <div class="task tb req copy proto" data-k="check" data-need="Protocol checklist · Protokoll-Checkliste">
+    <h3>Your protocol</h3>
+    <p>Fill in the {protocol|Protokoll} on your {worksheet|Arbeitsblatt} (Part 1). The {sentence starters|Satzanfänge} help you. Tick each part when you are done.</p>
+    <p class="de">Fülle das Protokoll auf deinem Arbeitsblatt aus (Teil 1). Die Satzanfänge helfen dir. Hake jeden Teil ab, wenn du fertig bist.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="c1"><span><b>Heading:</b> Experiment: How do air and water warm up?</span></label><p class="de">Überschrift: Experiment: Wie erwärmen sich Luft und Wasser?</p></li>
+      <li><label><input type="checkbox" id="c2"><span><b>Setup:</b> Draw the sketch with all labels.</span></label><p class="de">Versuchsaufbau: Zeichne die Skizze mit allen Beschriftungen.</p></li>
+      <li><label><input type="checkbox" id="c3"><span><b>Task:</b> We want to find out how much the temperature of air and water changes when we …</span></label><p class="de">Aufgabe: Wir wollen herausfinden, wie stark sich die Temperatur von Luft und Wasser ändert, wenn wir …</p></li>
+      <li><label><input type="checkbox" id="c4"><span><b>Observation:</b> The temperature of the air rose from … °C to … °C. The temperature of the water rose from … °C to … °C.</span></label><p class="de">Beobachtung: Die Temperatur der Luft stieg von … °C auf … °C. Die Temperatur des Wassers stieg von … °C auf … °C.</p></li>
+    </ul>
+  </div>
+
+  <div class="task tb note req copy" data-k="n1" data-p="1" data-need="Write your observation · Beobachtung notieren">
+    <h3>Write it down</h3>
+    <p>This is the observation for your protocol. Write it here and on your worksheet.</p>
+    <p class="de">Das ist die Beobachtung für dein Protokoll. Schreibe sie hier und auf dein Arbeitsblatt.</p>
+    <p class="starter">I observed that the temperature change in the</p>
+    <p class="de">Ich habe beobachtet, dass die Temperaturänderung in der/im …</p>
+    <textarea id="n1" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+  </div>
+
+  <div class="finish-row"><button class="btn finish" data-p="1">Finish Part 1 → unlock Part 2</button><div class="missing"></div></div>
+</section>
+
+<!-- ======================= PART 2 ======================= -->
+<style>
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:10px 0}
+.pics figure{margin:0;text-align:center}
+.pics svg{width:100%;height:auto;display:block;margin-bottom:6px}
+.dots circle{fill:var(--wa)}.dots .bx{fill:var(--bg);stroke:var(--line);stroke-width:2}
+.obs{font-size:19px;font-weight:700}
+</style>
+<section class="part" data-p="2" hidden>
+  <div class="phead"><span class="pnum">Part 2</span><h2>Why? Make hypotheses</h2><p class="sub">Teil 2 · Warum? Stelle Vermutungen auf</p></div>
+
+  <div class="task tb">
+    <p class="obs">Most groups observe: the temperature in the air rises much more than in the water.</p>
+    <p class="de">Die meisten Gruppen beobachten: Die Temperatur in der Luft steigt viel stärker als im Wasser.</p>
+    <p>But why? {Scientists|Wissenschaftler} first make {hypotheses|Vermutungen}. Then they test them. Let's do the same!</p>
+    <p class="de">Aber warum? Wissenschaftler stellen zuerst Vermutungen auf. Dann überprüfen sie sie. Machen wir es genauso!</p>
+  </div>
+
+  <div class="task tb dd req" data-k="p2a" data-need="Task A: complete the observation · Aufgabe A">
+    <h3>A · Complete the observation</h3>
+    <p>Drag the words into the gaps. Or tap a word and then tap a gap.</p>
+    <p class="de">Ziehe die Wörter in die Lücken. Oder tippe ein Wort an und dann eine Lücke.</p>
+    <div class="pool">
+      <span class="chip" data-k="air">air<small class="de">Luft</small></span>
+      <span class="chip" data-k="water">water<small class="de">Wasser</small></span>
+      <span class="chip" data-k="bigger">bigger<small class="de">größer</small></span>
+      <span class="chip" data-k="x">smaller<small class="de">kleiner</small></span>
+    </div>
+    <p class="cloze">The temperature in the test tube with <span class="zone gap" data-k="air" tabindex="0"></span> rose a lot. In the test tube with <span class="zone gap" data-k="water" tabindex="0"></span> it rose only a little. So the temperature change in air is <span class="zone gap" data-k="bigger" tabindex="0"></span> than in water.</p>
+    <p class="de">Die Temperatur im Reagenzglas mit … stieg stark. Im Reagenzglas mit … stieg sie nur wenig. Die Temperaturänderung in Luft ist also … als in Wasser.</p>
+    <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+  </div>
+
+  <div class="task tb dd req" data-k="p2b" data-after="p2a" data-need="Task B: mistake or physics · Aufgabe B">
+    <h3>B · Mistake or physics?</h3>
+    <p>Here are some ideas from other students. Some are {mistakes|Fehler} in the experiment. Others are real physics reasons. Sort them!</p>
+    <p class="de">Hier sind Ideen von anderen Schülern. Manche sind Fehler im Experiment. Andere sind echte physikalische Gründe. Sortiere sie!</p>
+    <div class="pool">
+      <span class="chip" data-k="m">One tealight had a bigger flame.<small class="de">Ein Teelicht hatte eine größere Flamme.</small></span>
+      <span class="chip" data-k="m">One test tube was closer to the flame.<small class="de">Ein Reagenzglas war näher an der Flamme.</small></span>
+      <span class="chip" data-k="m">The thermometer touched the hot glass.<small class="de">Das Thermometer hat das heiße Glas berührt.</small></span>
+      <span class="chip" data-k="p">Water has many more particles than air.<small class="de">Wasser hat viel mehr Teilchen als Luft.</small></span>
+      <span class="chip" data-k="p">Water needs more energy to get warmer.<small class="de">Wasser braucht mehr Energie, um wärmer zu werden.</small></span>
+      <span class="chip" data-k="p">Air particles are far away from each other.<small class="de">Luftteilchen sind weit voneinander entfernt.</small></span>
+    </div>
+    <div class="zones">
+      <div class="zone" data-k="m" tabindex="0"><b class="zl">Experiment mistake – we must avoid it</b><small class="de">Versuchsfehler – müssen wir vermeiden</small></div>
+      <div class="zone" data-k="p" tabindex="0"><b class="zl">Physics reason – a good hypothesis</b><small class="de">Physikalischer Grund – eine gute Vermutung</small></div>
+    </div>
+    <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+  </div>
+
+  <div class="task tb dd req copy" data-k="p2c" data-after="p2b" data-need="Task C: particle pictures · Aufgabe C">
+    <h3>C · Zoom in: particles</h3>
+    <p>Imagine a {magic microscope|Zaubermikroskop}. It shows the tiny {particles|Teilchen} in the same small space. Which picture shows air, which shows water?</p>
+    <p class="de">Stell dir ein Zaubermikroskop vor. Es zeigt die winzigen Teilchen im gleichen kleinen Raum. Welches Bild zeigt Luft, welches Wasser?</p>
+    <div class="pool">
+      <span class="chip" data-k="air">air<small class="de">Luft</small></span>
+      <span class="chip" data-k="water">water<small class="de">Wasser</small></span>
+    </div>
+    <div class="pics">
+      <figure><svg class="dots" viewBox="0 0 200 150" data-dots="7" aria-label="picture A: few particles far apart"></svg><b>Picture A:</b> <span class="zone gap" data-k="air" tabindex="0"></span></figure>
+      <figure><svg class="dots" viewBox="0 0 200 150" data-dots="70" aria-label="picture B: many particles close together"></svg><b>Picture B:</b> <span class="zone gap" data-k="water" tabindex="0"></span></figure>
+    </div>
+    <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+  </div>
+
+  <div class="task tb mc req" data-k="p2d" data-after="p2c" data-need="Task D: question · Aufgabe D">
+    <h3>D · Think!</h3>
+    <p>The candle has to heat all particles in its test tube. In which tube must the candle heat <b>more</b> particles?</p>
+    <p class="de">Die Kerze muss alle Teilchen in ihrem Reagenzglas erwärmen. In welchem Glas muss die Kerze <b>mehr</b> Teilchen erwärmen?</p>
+    <div class="opts">
+      <button class="opt">in the tube with air<span class="de">im Glas mit Luft</span></button>
+      <button class="opt" data-ok>in the tube with water<span class="de">im Glas mit Wasser</span></button>
+      <button class="opt">the same in both tubes<span class="de">in beiden Gläsern gleich viele</span></button>
+    </div>
+    <div class="hint"><p>Look at the particle pictures again!</p><p class="de">Schau dir die Teilchenbilder noch einmal an!</p></div>
+    <div class="explain"><p>Right! Water is much {denser|dichter} than air. There are many more particles in it.</p><p class="de">Richtig! Wasser ist viel dichter als Luft. Es enthält viel mehr Teilchen.</p></div>
+  </div>
+
+  <div class="task tb note req copy" data-k="n2" data-p="2" data-after="p2d" data-need="Write your hypothesis · Vermutung notieren">
+    <h3>E · Your hypothesis</h3>
+    <p>Write your hypothesis here and on your worksheet (Part 2). Use the sentence starter.</p>
+    <p class="de">Schreibe deine Vermutung hier und auf dein Arbeitsblatt (Teil 2). Nutze den Satzanfang.</p>
+    <p class="starter">My hypothesis: The temperature in the air rose more, because</p>
+    <p class="de">Meine Vermutung: Die Temperatur in der Luft stieg stärker, weil …</p>
+    <textarea id="n2" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+  </div>
+
+  <div class="finish-row"><button class="btn finish" data-p="2">Finish Part 2 → unlock Part 3</button><div class="missing"></div></div>
+</section>
+
+<!-- ======================= PART 3 ======================= -->
+<style>
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:12px 0}
+.def{background:var(--bg);border-radius:14px;padding:14px 16px;border-top:6px solid var(--fl)}
+.def.te{border-top-color:var(--wa)}
+.def h4{font-size:20px}
+.share{display:grid;gap:12px;margin:12px 0}
+.share>div{background:var(--bg);border-radius:14px;padding:12px 14px}
+.prow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.pt{width:46px;height:46px;border-radius:50%;background:var(--wa);display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:3px;padding:6px}
+.pt i{width:9px;height:9px;border-radius:50%;background:var(--yel)}
+.simgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:12px 0}
+.simcol{background:var(--bg);border-radius:16px;padding:12px;border:2px solid var(--line)}
+.simcol h4{display:flex;justify-content:space-between;gap:8px;font-size:20px}
+.simcol h4 small{font:400 14px "Atkinson Hyperlegible",sans-serif;color:var(--mut)}
+.simcol canvas{width:100%;height:220px;display:block;border-radius:12px;background:light-dark(#eef3f8,#0f171f)}
+.simcol.wat canvas{background:light-dark(#e4efff,#0c1a2c)}
+.candle{display:block;margin:-4px auto 6px;width:90px;height:46px}
+.candle .fl{opacity:.15;transition:opacity .3s}
+.on .candle .fl{opacity:1}
+.read{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.thm{display:flex;flex-direction:column;align-items:center;gap:4px}
+.th{width:22px;height:120px;border-radius:11px;border:2px solid var(--ink);position:relative;overflow:hidden;background:var(--bg)}
+.th i{position:absolute;left:0;right:0;bottom:0;background:#e2401a;height:30%}
+.tv{font:700 24px Lexend,sans-serif;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:8px;font-size:15px}
+.bars div>span{display:flex;justify-content:space-between;gap:6px}
+.track{height:14px;border-radius:7px;background:var(--card);overflow:hidden}
+.track i{display:block;height:100%;width:0}
+.b1 i{background:var(--yel)}.b2 i{background:var(--wa)}.b3 i{background:var(--fl)}
+.simctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#s1-t{font:700 22px Lexend,sans-serif;font-variant-numeric:tabular-nums}
+.board{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:18px clamp(14px,3vw,26px)}
+.board h4{font-size:24px;color:var(--fl)}
+.board ul{padding-left:22px}
+.board u{text-decoration-thickness:2px}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;align-items:center}
+.bgrid svg{width:100%;max-width:340px;height:auto}
+</style>
+<section class="part" data-p="3" hidden>
+  <div class="phead"><span class="pnum">Part 3</span><h2>The real explanation</h2><p class="sub">Teil 3 · Die richtige Erklärung – Schritt für Schritt</p></div>
+
+  <div class="task tb mc req" data-k="p3a" data-need="Step 1: big question · Schritt 1">
+    <h3>Step 1 · The big question</h3>
+    <p>Is {temperature|Temperatur} the same as {thermal energy|thermische Energie}?</p>
+    <p class="de">Ist Temperatur dasselbe wie thermische Energie?</p>
+    <div class="opts">
+      <button class="opt">Yes, it is the same.<span class="de">Ja, das ist dasselbe.</span></button>
+      <button class="opt" data-ok>No, it is different.<span class="de">Nein, das ist etwas anderes.</span></button>
+    </div>
+    <div class="hint"><p>Hmm, are you sure? Think about it again.</p><p class="de">Hm, bist du sicher? Denk noch einmal nach.</p></div>
+    <div class="explain"><p><b>No!</b> They are different. Let's find out what the difference is.</p><p class="de"><b>Nein!</b> Das ist etwas anderes. Finden wir heraus, was der Unterschied ist.</p></div>
+  </div>
+
+  <div data-after="p3a">
+    <div class="task tb">
+      <h3>Step 2 · Two important words</h3>
+      <div class="defs">
+        <div class="def"><h4>Temperature</h4><p>shows the {average|durchschnittliche} {kinetic energy|Bewegungsenergie} <b>per particle</b>.</p><p class="de">Temperatur zeigt die durchschnittliche Bewegungsenergie <b>pro Teilchen</b>.</p></div>
+        <div class="def te"><h4>Thermal energy</h4><p>is the {total|gesamte} kinetic energy of <b>all particles together</b>.</p><p class="de">Thermische Energie ist die gesamte Bewegungsenergie <b>aller Teilchen zusammen</b>.</p></div>
+      </div>
+      <p><b>Think of a pizza party:</b> Thermal energy is the whole pizza. Temperature is how much pizza each person gets. Here, the yellow dots are energy. Both groups get 8 energy dots.</p>
+      <p class="de"><b>Denk an eine Pizza-Party:</b> Thermische Energie ist die ganze Pizza. Temperatur ist, wie viel Pizza jede Person bekommt. Hier sind die gelben Punkte Energie. Beide Gruppen bekommen 8 Energiepunkte.</p>
+      <div class="share">
+        <div><b>Air: 2 particles share 8 energy dots → 4 dots each → high temperature</b><div class="prow" data-share="2,4"></div><span class="de">Luft: 2 Teilchen teilen sich 8 Energiepunkte → je 4 Punkte → hohe Temperatur</span></div>
+        <div><b>Water: 8 particles share 8 energy dots → 1 dot each → low temperature</b><div class="prow" data-share="8,1"></div><span class="de">Wasser: 8 Teilchen teilen sich 8 Energiepunkte → je 1 Punkt → niedrige Temperatur</span></div>
+      </div>
+    </div>
+
+    <div class="task tb dd req" data-k="p3c" data-need="Step 2: fill in the definitions · Schritt 2">
+      <h3>Step 2 · Fill in the gaps</h3>
+      <p>Two cards do not fit. Leave them in the box.</p>
+      <p class="de">Zwei Kärtchen passen nicht. Lass sie im Kasten.</p>
+      <div class="pool">
+        <span class="chip" data-k="avg">average<small class="de">durchschnittliche</small></span>
+        <span class="chip" data-k="per">per particle<small class="de">pro Teilchen</small></span>
+        <span class="chip" data-k="tot">total<small class="de">gesamte</small></span>
+        <span class="chip" data-k="all">all particles together<small class="de">aller Teilchen zusammen</small></span>
+        <span class="chip" data-k="x">biggest<small class="de">größte</small></span>
+        <span class="chip" data-k="x">only one particle<small class="de">nur eines Teilchens</small></span>
+      </div>
+      <p class="cloze"><b>Temperature</b> shows the <span class="zone gap" data-k="avg" tabindex="0"></span> kinetic energy <span class="zone gap" data-k="per" tabindex="0"></span>.<br><b>Thermal energy</b> is the <span class="zone gap" data-k="tot" tabindex="0"></span> kinetic energy of <span class="zone gap" data-k="all" tabindex="0"></span>.</p>
+      <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+    </div>
+  </div>
+
+  <div data-after="p3c">
+    <div class="task tb req" id="sim1" data-k="sim1" data-need="Step 3: run the simulation · Schritt 3: Simulation">
+      <h3>Step 3 · Simulation: air and water side by side</h3>
+      <p>Each dot is a particle (in reality there are many, many more). Press <b>Light the candles</b>. Watch for 60 seconds: the particles, the {thermometers|Thermometer} and the energy bars.</p>
+      <p class="de">Jeder Punkt ist ein Teilchen (in Wirklichkeit sind es viel, viel mehr). Drücke <b>Light the candles</b>. Beobachte 60 Sekunden lang: die Teilchen, die Thermometer und die Energiebalken.</p>
+      <div class="simctl"><button class="btn" id="s1-go">Light the candles</button><button id="s1-reset">Reset</button><span id="s1-t">0 s</span><span style="color:var(--mut)">(the model runs 4× faster)</span></div>
+      <div class="simgrid">
+        <div class="simcol" id="col-a">
+          <h4>Air <small>8 particles · Luft</small></h4>
+          <canvas id="cvA" aria-label="air particles"></canvas>
+          <svg class="candle" viewBox="0 0 90 46"><g class="fl"><path d="M45 2 C54 14 53 24 45 26 C37 24 36 14 45 2Z" fill="#ff8a1f"/><path d="M45 12 C49 18 49 23 45 24 C41 23 41 18 45 12Z" fill="#ffd84a"/></g><rect x="20" y="28" width="50" height="14" fill="#cfd6de" stroke="currentColor" stroke-width="2"/><ellipse cx="45" cy="28" rx="25" ry="5" fill="#f4f1ea" stroke="currentColor" stroke-width="2"/></svg>
+          <div class="read">
+            <div class="thm"><div class="th"><i id="a-th"></i></div><span class="tv" id="a-T">20.0 °C</span></div>
+            <div class="bars">
+              <div class="b1"><span>Energy from candle <b id="a-v1">0</b></span><div class="track"><i id="a-b1"></i></div></div>
+              <div class="b2"><span>Thermal energy (all) <b id="a-v2">0</b></span><div class="track"><i id="a-b2"></i></div></div>
+              <div class="b3"><span>Energy per particle <b id="a-v3">0</b></span><div class="track"><i id="a-b3"></i></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="simcol wat" id="col-w">
+          <h4>Water <small>64 particles · Wasser</small></h4>
+          <canvas id="cvW" aria-label="water particles"></canvas>
+          <svg class="candle" viewBox="0 0 90 46"><g class="fl"><path d="M45 2 C54 14 53 24 45 26 C37 24 36 14 45 2Z" fill="#ff8a1f"/><path d="M45 12 C49 18 49 23 45 24 C41 23 41 18 45 12Z" fill="#ffd84a"/></g><rect x="20" y="28" width="50" height="14" fill="#cfd6de" stroke="currentColor" stroke-width="2"/><ellipse cx="45" cy="28" rx="25" ry="5" fill="#f4f1ea" stroke="currentColor" stroke-width="2"/></svg>
+          <div class="read">
+            <div class="thm"><div class="th"><i id="w-th"></i></div><span class="tv" id="w-T">20.0 °C</span></div>
+            <div class="bars">
+              <div class="b1"><span>Energy from candle <b id="w-v1">0</b></span><div class="track"><i id="w-b1"></i></div></div>
+              <div class="b2"><span>Thermal energy (all) <b id="w-v2">0</b></span><div class="track"><i id="w-b2"></i></div></div>
+              <div class="b3"><span>Energy per particle <b id="w-v3">0</b></span><div class="track"><i id="w-b3"></i></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="de">Energy from candle = Energie von der Kerze · Thermal energy (all) = thermische Energie (alle Teilchen) · Energy per particle = Energie pro Teilchen. Farbe: blau = langsam/kalt, rot = schnell/heiß.</p>
+      <p style="color:var(--mut);font-size:15px;margin:0">Colour: blue = slow and cold, red = fast and hot. Energy in “energy units” (model).</p>
+    </div>
+
+    <div class="task tb mc req" data-k="p3q1" data-after="sim1" data-need="Simulation question 1 · Frage 1">
+      <h3>Question 1</h3>
+      <p>Look at the yellow bars. Which test tube gets more energy from its candle?</p>
+      <p class="de">Schau auf die gelben Balken. Welches Reagenzglas bekommt mehr Energie von seiner Kerze?</p>
+      <div class="opts">
+        <button class="opt">the air<span class="de">die Luft</span></button>
+        <button class="opt">the water<span class="de">das Wasser</span></button>
+        <button class="opt" data-ok>both get the same<span class="de">beide bekommen gleich viel</span></button>
+      </div>
+      <div class="hint"><p>Compare the yellow bars of air and water.</p><p class="de">Vergleiche die gelben Balken von Luft und Wasser.</p></div>
+      <div class="explain"><p>Right: both candles are the same. They give the same energy.</p><p class="de">Richtig: Beide Kerzen sind gleich. Sie geben die gleiche Energie ab.</p></div>
+    </div>
+    <div class="task tb mc req" data-k="p3q2" data-after="p3q1" data-need="Simulation question 2 · Frage 2">
+      <h3>Question 2</h3>
+      <p>Look at the blue bars. Which one has more thermal energy?</p>
+      <p class="de">Schau auf die blauen Balken. Was hat mehr thermische Energie?</p>
+      <div class="opts">
+        <button class="opt">the air<span class="de">die Luft</span></button>
+        <button class="opt" data-ok>the water<span class="de">das Wasser</span></button>
+        <button class="opt">both the same<span class="de">beide gleich viel</span></button>
+      </div>
+      <div class="hint"><p>Thermal energy = the energy of all particles together. Who has more particles?</p><p class="de">Thermische Energie = Energie aller Teilchen zusammen. Wer hat mehr Teilchen?</p></div>
+      <div class="explain"><p>Yes! Water has many particles. All together, they have a lot of thermal energy.</p><p class="de">Ja! Wasser hat viele Teilchen. Zusammen haben sie viel thermische Energie.</p></div>
+    </div>
+    <div class="task tb mc req copy" data-k="p3q3" data-after="p3q2" data-need="Simulation question 3 · Frage 3">
+      <h3>Question 3</h3>
+      <p>Look at the thermometers. Which one has the bigger temperature change?</p>
+      <p class="de">Schau auf die Thermometer. Wo ist die Temperaturänderung größer?</p>
+      <div class="opts">
+        <button class="opt" data-ok>the air<span class="de">bei der Luft</span></button>
+        <button class="opt">the water<span class="de">beim Wasser</span></button>
+      </div>
+      <div class="hint"><p>Look at the red thermometers again.</p><p class="de">Schau noch einmal auf die roten Thermometer.</p></div>
+      <div class="explain"><p>Correct! The water has <b>more</b> thermal energy, but the air gets <b>hotter</b>. So temperature is <b>not</b> the same as thermal energy!</p><p class="de">Richtig! Das Wasser hat <b>mehr</b> thermische Energie, aber die Luft wird <b>heißer</b>. Temperatur ist also <b>nicht</b> dasselbe wie thermische Energie!</p></div>
+    </div>
+  </div>
+
+  <div class="task tb dd req" data-k="p3o" data-after="p3q3" data-need="Step 4: order the explanation · Schritt 4">
+    <h3>Step 4 · Build the explanation</h3>
+    <p>Put the sentences in the right order. Then you have the full explanation of our experiment.</p>
+    <p class="de">Bringe die Sätze in die richtige Reihenfolge. Dann hast du die vollständige Erklärung unseres Experiments.</p>
+    <div class="pool">
+      <span class="chip" data-k="1">Air is less dense (dicht) than water.<small class="de">Luft ist weniger dicht als Wasser.</small></span>
+      <span class="chip" data-k="2">The candle heats fewer particles.<small class="de">Die Kerze erwärmt weniger Teilchen.</small></span>
+      <span class="chip" data-k="3">Each particle gets more kinetic energy.<small class="de">Jedes Teilchen bekommt mehr Bewegungsenergie.</small></span>
+      <span class="chip" data-k="4">The particles get faster.<small class="de">Die Teilchen werden schneller.</small></span>
+      <span class="chip" data-k="5">So the temperature change is bigger.<small class="de">Deshalb ist die Temperaturänderung größer.</small></span>
+    </div>
+    <div class="ord"><span class="num">1</span><div class="zone gap" data-k="1" tabindex="0"></div></div>
+    <div class="ord"><span class="num">2</span><div class="zone gap" data-k="2" tabindex="0"></div></div>
+    <div class="ord"><span class="num">3</span><div class="zone gap" data-k="3" tabindex="0"></div></div>
+    <div class="ord"><span class="num">4</span><div class="zone gap" data-k="4" tabindex="0"></div></div>
+    <div class="ord"><span class="num">5</span><div class="zone gap" data-k="5" tabindex="0"></div></div>
+    <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+  </div>
+
+  <div data-after="p3o">
+    <div class="task tb copy">
+      <h3>Step 5 · Complete your worksheet</h3>
+      <p>Well done! This is the result. Use it to fill in the gaps on your {worksheet|Arbeitsblatt} (Part 3).</p>
+      <p class="de">Gut gemacht! Das ist das Ergebnis. Fülle damit die Lücken auf deinem Arbeitsblatt (Teil 3).</p>
+      <div class="board">
+        <h4>Temperature and particle motion</h4>
+        <p><b>Temperature = thermal energy?</b><br>No!</p>
+        <ul>
+          <li>Temperature shows the <u>average kinetic energy per particle</u>.</li>
+          <li>Thermal energy is the <u>total kinetic energy of all particles together</u>.</li>
+        </ul>
+        <p><b>Explanation of the experiment:</b></p>
+        <div class="bgrid">
+          <svg viewBox="0 0 372 130" aria-label="sketch: test tube with air and test tube with water"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M20 20 H230 A20 20 0 0 1 230 60 H20 Z"/><path d="M20 80 H230 A20 20 0 0 1 230 120 H20 Z"/></g><path d="M150 83 H230 A17 17 0 0 1 230 117 H150 Z" fill="var(--wa)" opacity=".5"/><text x="262" y="48" fill="currentColor" font-size="20" font-weight="700">Luft</text><text x="262" y="108" fill="currentColor" font-size="20" font-weight="700">Wasser</text></svg>
+          <ul>
+            <li>Air is less dense (dicht) than water.</li>
+            <li>The candle heats fewer particles.</li>
+            <li>Each particle gets more kinetic energy.</li>
+            <li>They get faster ⇒ bigger temperature change.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="task tb note req" data-k="n3a" data-p="3" data-need="Note: temperature · Notiz Temperatur">
+      <h3>Write it in your own words</h3>
+      <p class="starter">Temperature is not the same as thermal energy. Temperature shows</p>
+      <p class="de">Temperatur ist nicht dasselbe wie thermische Energie. Temperatur zeigt …</p>
+      <textarea id="n3a" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+    </div>
+    <div class="task tb note req" data-k="n3b" data-p="3" data-need="Note: explanation · Notiz Erklärung">
+      <p class="starter">In our experiment, the temperature of the air rose more, because</p>
+      <p class="de">In unserem Experiment stieg die Temperatur der Luft stärker, weil …</p>
+      <textarea id="n3b" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+    </div>
+  </div>
+
+  <div class="finish-row"><button class="btn finish" data-p="3">Finish Part 3 → unlock Part 4</button><div class="missing"></div></div>
+</section>
+
+<!-- ======================= PART 4 ======================= -->
+<style>
+.hot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:center;background:var(--bg);border-radius:16px;padding:16px}
+#skT{width:100%;accent-color:var(--fl);height:44px}
+.bigT{font:700 clamp(44px,8vw,64px) Lexend,sans-serif;line-height:1}
+.meter{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:10px 0}
+.meter i{height:16px;border-radius:4px;background:var(--line)}
+#sk-txt{font-size:19px;font-weight:700;margin:6px 0}
+#sk-time{color:var(--mut)}
+.src{font-size:14px;color:var(--mut)}
+.simcol.skin canvas{height:200px}
+.skread{display:grid;gap:6px;margin-top:8px;font-size:15px}
+.skread .tv{font-size:22px}
+.b4 i{background:#e2401a}
+#s2-t{font:700 22px Lexend,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<section class="part" data-p="4" hidden>
+  <div class="phead"><span class="pnum">Part 4</span><h2>Hot water and the sauna</h2><p class="sub">Teil 4 · Ausblick: heißes Wasser und die Sauna</p></div>
+
+  <div class="task tb">
+    <h3>How hot is too hot?</h3>
+    <p>Hot water from the {tap|Wasserhahn} can be about 60 °C. A cup of tea is about 80 °C. Hot water can hurt your skin very fast. This is called a {scald|Verbrühung}. Move the {slider|Schieberegler} and find out what happens.</p>
+    <p class="de">Heißes Wasser aus dem Wasserhahn kann etwa 60 °C haben. Eine Tasse Tee hat etwa 80 °C. Heißes Wasser kann die Haut sehr schnell verletzen. Das nennt man Verbrühung. Bewege den Schieberegler und finde heraus, was passiert.</p>
+    <div class="hot">
+      <div>
+        <div class="bigT" id="sk-T">40 °C</div>
+        <label for="skT" style="font-weight:700">Water temperature · Wassertemperatur</label>
+        <input type="range" id="skT" min="36" max="80" step="1" value="40">
+      </div>
+      <div>
+        <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p id="sk-txt"></p>
+        <p class="de" id="sk-de"></p>
+        <p id="sk-time"></p>
+      </div>
+    </div>
+    <p class="src">Orientation values from our class summary. The risk grows with temperature and contact time. Children's skin is thinner and gets hurt faster.</p>
+  </div>
+
+  <div class="task tb dd req copy" data-k="p4a" data-need="Match temperatures · Temperaturen zuordnen">
+    <h3>A · What happens at which temperature?</h3>
+    <p>Match the cards to the temperatures.</p>
+    <p class="de">Ordne die Kärtchen den Temperaturen zu.</p>
+    <div class="pool">
+      <span class="chip" data-k="45">Red skin and pain after longer contact<small class="de">Hautrötung und Schmerzen nach längerem Kontakt</small></span>
+      <span class="chip" data-k="50">Scalds after a few minutes<small class="de">Verbrühungen nach wenigen Minuten</small></span>
+      <span class="chip" data-k="60">Severe scalds for children after about 3 seconds<small class="de">Schwere Verbrühungen bei Kindern nach etwa 3 Sekunden</small></span>
+      <span class="chip" data-k="70">Deep burns in a fraction of a second<small class="de">Tiefe Verbrennungen in Sekundenbruchteilen</small></span>
+    </div>
+    <div class="zones">
+      <div class="zone" data-k="45" data-max="1" tabindex="0"><b class="zl">45 °C</b></div>
+      <div class="zone" data-k="50" data-max="1" tabindex="0"><b class="zl">50 °C</b></div>
+      <div class="zone" data-k="60" data-max="1" tabindex="0"><b class="zl">60 °C</b></div>
+      <div class="zone" data-k="70" data-max="1" tabindex="0"><b class="zl">70 °C and more</b></div>
+    </div>
+    <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+  </div>
+
+  <div class="task tb mc req copy" data-k="p4b" data-after="p4a" data-need="Question: why hotter hurts faster · Frage B">
+    <h3>B · Use the particle model</h3>
+    <p>Why does hotter water hurt your skin faster?</p>
+    <p class="de">Warum verletzt heißeres Wasser die Haut schneller?</p>
+    <div class="opts">
+      <button class="opt">Hot water is heavier.<span class="de">Heißes Wasser ist schwerer.</span></button>
+      <button class="opt" data-ok>Its particles are faster. They give more energy to the skin every second.<span class="de">Seine Teilchen sind schneller. Sie geben der Haut jede Sekunde mehr Energie.</span></button>
+      <button class="opt">Hot water has fewer particles.<span class="de">Heißes Wasser hat weniger Teilchen.</span></button>
+    </div>
+    <div class="hint"><p>Higher temperature = more kinetic energy per particle …</p><p class="de">Höhere Temperatur = mehr Bewegungsenergie pro Teilchen …</p></div>
+    <div class="explain"><p>Exactly! Faster particles hit the skin and give it their energy. The skin gets too hot – and gets hurt.</p><p class="de">Genau! Schnellere Teilchen treffen auf die Haut und geben ihr Energie. Die Haut wird zu heiß – und wird verletzt.</p></div>
+  </div>
+
+  <div data-after="p4b">
+    <div class="task tb mc req" data-k="p4poll" data-poll data-need="Sauna riddle: your guess · Sauna-Rätsel: Tipp">
+      <h3>C · The sauna riddle</h3>
+      <p>In a {sauna|Sauna} the air is often 90 to 100 °C. Adults sit there for about 10 minutes – and they are fine. But water at 100 °C causes very bad scalds in less than a second. Both have the same temperature. What do you think?</p>
+      <p class="de">In einer Sauna hat die Luft oft 90 bis 100 °C. Erwachsene sitzen dort etwa 10 Minuten – und es geht ihnen gut. Aber Wasser mit 100 °C verursacht in weniger als einer Sekunde schlimme Verbrühungen. Beide haben die gleiche Temperatur. Was denkst du?</p>
+      <div class="opts">
+        <button class="opt">Air at 100 °C is more dangerous.<span class="de">Luft mit 100 °C ist gefährlicher.</span></button>
+        <button class="opt">Water at 100 °C is more dangerous.<span class="de">Wasser mit 100 °C ist gefährlicher.</span></button>
+        <button class="opt">Both are equally dangerous.<span class="de">Beide sind gleich gefährlich.</span></button>
+      </div>
+      <div class="explain"><p>Thanks for your guess! Now write down why you think so – then test it.</p><p class="de">Danke für deinen Tipp! Schreib jetzt auf, warum du das denkst – dann teste es.</p></div>
+    </div>
+  </div>
+
+  <div class="task tb note req" data-k="n4a" data-p="4" data-after="p4poll" data-need="Sauna hypothesis · Sauna-Vermutung">
+    <h3>D · Your hypothesis</h3>
+    <p class="starter">I think the sauna is not so dangerous, because</p>
+    <p class="de">Ich denke, die Sauna ist nicht so gefährlich, weil …</p>
+    <textarea id="n4a" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+  </div>
+
+  <div class="task tb req" id="sim2" data-k="sim2" data-after="n4a" data-need="Run the skin simulation · Haut-Simulation starten">
+    <h3>E · Test it: particles hit your skin</h3>
+    <p>Both boxes are 100 °C. So the particles have the same speed. The pink {strip|Streifen} at the bottom is your skin. Count the {hits|Treffer}!</p>
+    <p class="de">Beide Kästen haben 100 °C. Die Teilchen sind also gleich schnell. Der rosa Streifen unten ist deine Haut. Zähle die Treffer!</p>
+    <p><b>Super slow motion:</b> 10 seconds here are only 1 second in reality. The clock shows the real time. Your blood and sweat cool your skin all the time.</p>
+    <p class="de"><b>Superzeitlupe:</b> 10 Sekunden hier sind in Wirklichkeit nur 1 Sekunde. Die Uhr zeigt die echte Zeit. Dein Blut und dein Schweiß kühlen die Haut die ganze Zeit.</p>
+    <div class="simctl"><button class="btn" id="s2-go">Start: 1 second in slow motion</button><button id="s2-reset">Reset</button><span>Real time · echte Zeit: <b id="s2-t">0.00 s</b></span></div>
+    <div class="simgrid">
+      <div class="simcol skin">
+        <h4>Sauna: air 100 °C <small>Luft</small></h4>
+        <canvas id="cvS" aria-label="sauna air particles hitting skin"></canvas>
+        <div class="skread">
+          <span>Hits on the skin · Treffer: <b id="S-h">0</b></span>
+          <div class="b4"><span>Skin temperature (model) · Hauttemperatur: <b class="tv" id="S-T">33 °C</b></span><div class="track"><i id="S-b"></i></div></div>
+          <b id="S-msg">OK</b>
+        </div>
+      </div>
+      <div class="simcol skin wat">
+        <h4>Water 100 °C <small>Wasser</small></h4>
+        <canvas id="cvH" aria-label="hot water particles hitting skin"></canvas>
+        <div class="skread">
+          <span>Hits on the skin · Treffer: <b id="H-h">0</b></span>
+          <div class="b4"><span>Skin temperature (model) · Hauttemperatur: <b class="tv" id="H-T">33 °C</b></span><div class="track"><i id="H-b"></i></div></div>
+          <b id="H-msg">OK</b>
+        </div>
+      </div>
+    </div>
+    <div class="callout" id="s2-real" hidden><p><b>In reality:</b> Water at 100 °C scalds your skin in a fraction of a second. In the sauna, only a few particles hit the skin. Blood and sweat can carry this energy away, so the skin only gets warm.</p><p class="de"><b>In Wirklichkeit:</b> Wasser mit 100 °C verbrüht die Haut in Sekundenbruchteilen. In der Sauna treffen nur wenige Teilchen auf die Haut. Blut und Schweiß können diese Energie abtransportieren, deshalb wird die Haut nur warm.</p></div>
+  </div>
+
+  <div class="task tb dd req copy" data-k="p4c" data-after="sim2" data-need="Sauna explanation gaps · Sauna-Lückentext">
+    <h3>F · Solve the riddle</h3>
+    <p>Fill in the gaps. Three cards do not fit.</p>
+    <p class="de">Fülle die Lücken. Drei Kärtchen passen nicht.</p>
+    <div class="pool">
+      <span class="chip" data-k="same">same<small class="de">gleiche</small></span>
+      <span class="chip" data-k="fewer">fewer<small class="de">weniger</small></span>
+      <span class="chip" data-k="many">many<small class="de">viele</small></span>
+      <span class="chip" data-k="fast">very fast<small class="de">sehr schnell</small></span>
+      <span class="chip" data-k="sweat">sweat<small class="de">Schweiß</small></span>
+      <span class="chip" data-k="x">more<small class="de">mehr</small></span>
+      <span class="chip" data-k="x">slowly<small class="de">langsam</small></span>
+      <span class="chip" data-k="x">different<small class="de">unterschiedliche</small></span>
+    </div>
+    <p class="cloze">In the sauna and in hot water, the particles have the <span class="zone gap" data-k="same" tabindex="0"></span> average kinetic energy – the temperature is the same. But air has <span class="zone gap" data-k="fewer" tabindex="0"></span> particles. So only a few particles hit your skin every second. Water has <span class="zone gap" data-k="many" tabindex="0"></span> particles. They give the skin a lot of energy <span class="zone gap" data-k="fast" tabindex="0"></span>. In the dry sauna, our <span class="zone gap" data-k="sweat" tabindex="0"></span> also {evaporates|verdunstet} and cools the skin.</p>
+    <p class="de">In der Sauna und in heißem Wasser haben die Teilchen die … durchschnittliche Bewegungsenergie – die Temperatur ist gleich. Aber Luft hat … Teilchen. Deshalb treffen nur wenige Teilchen pro Sekunde auf die Haut. Wasser hat … Teilchen. Sie geben der Haut … viel Energie. In der trockenen Sauna verdunstet außerdem unser … und kühlt die Haut.</p>
+    <div class="ddbar"><button class="btn ddcheck">Check</button><div class="fb"></div></div>
+  </div>
+
+  <div class="task tb note req copy" data-k="n4b" data-p="4" data-after="p4c" data-need="Final sauna note · Ergebnis Sauna">
+    <h3>G · Write down the answer</h3>
+    <p>Write the answer here and on your worksheet (Part 4).</p>
+    <p class="de">Schreibe die Antwort hier und auf dein Arbeitsblatt (Teil 4).</p>
+    <p class="starter">A sauna at 100 °C is bearable, but water at 100 °C is dangerous, because</p>
+    <p class="de">Eine Sauna mit 100 °C ist aushaltbar, aber Wasser mit 100 °C ist gefährlich, weil …</p>
+    <textarea id="n4b" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+    <p class="src">Safety: People stay in a sauna only for a short time and drink enough water. Never touch hot metal in a sauna!</p>
+  </div>
+
+  <div class="finish-row"><button class="btn finish" data-p="4">Finish Part 4 → unlock the Profi zone</button><div class="missing"></div></div>
+</section>
+
+<!-- ======================= PART 5 ======================= -->
+<style>
+.riddles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.riddles .task{margin:0;border:2px solid var(--line)}
+.letter{float:right;font:700 30px Lexend,sans-serif;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--line);color:var(--mut);margin:0 0 6px 10px}
+.solved .letter,.isdone .letter{background:var(--fl);color:#fff}
+.safe{background:var(--hd);color:#fff;border-radius:18px;padding:22px clamp(14px,3vw,28px);margin:18px 0}
+.safe h3{font-size:28px}
+#slots{display:flex;gap:8px;margin:12px 0}
+#slots span{width:52px;height:60px;border-radius:10px;background:#ffffff22;display:grid;place-items:center;font:700 30px Lexend,sans-serif}
+.safe .row{display:flex;flex-wrap:wrap;gap:10px}
+.safe input{max-width:240px;text-transform:uppercase;font-weight:700;letter-spacing:4px}
+.safe .btn{background:#fff;color:var(--hd);border-color:#fff}
+#safe-open{background:#fff;color:var(--ink);border-radius:14px;padding:16px;margin-top:14px}
+#safe-fb{width:100%;margin:6px 0 0}
+.code .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.code input{max-width:140px}
+</style>
+<section class="part" data-p="5" hidden>
+  <div class="phead"><span class="pnum">Part 5</span><h2>Profi zone: crack the safe</h2><p class="sub">Teil 5 · Profi-Zone: Knacke den Tresor</p></div>
+
+  <div class="task tb">
+    <p>You are fast! Here are five {riddles|Rätsel}. Each solved riddle gives you one letter. With all five letters you can open the {safe|Tresor}. Use what you know about temperature and thermal energy!</p>
+    <p class="de">Du bist schnell! Hier sind fünf Rätsel. Jedes gelöste Rätsel gibt dir einen Buchstaben. Mit allen fünf Buchstaben kannst du den Tresor öffnen. Nutze, was du über Temperatur und thermische Energie weißt!</p>
+  </div>
+
+  <div class="riddles">
+    <div class="task tb mc" data-k="r1" data-letter="J">
+      <span class="letter">J</span>
+      <h3>Riddle 1 · The sparkler</h3>
+      <p>The sparks of a {sparkler|Wunderkerze} are hotter than 1000 °C. But when a spark lands on your hand, you hardly feel it. How is this possible?</p>
+      <p class="de">Die Funken einer Wunderkerze sind heißer als 1000 °C. Aber wenn ein Funke auf deiner Hand landet, spürst du ihn kaum. Wie ist das möglich?</p>
+      <div class="opts">
+        <button class="opt">The sparks are not really hot.<span class="de">Die Funken sind gar nicht wirklich heiß.</span></button>
+        <button class="opt" data-ok>A spark is tiny. It has very few particles, so it has very little thermal energy.<span class="de">Ein Funke ist winzig. Er hat sehr wenige Teilchen und deshalb sehr wenig thermische Energie.</span></button>
+        <button class="opt">Skin cannot feel temperatures above 1000 °C.<span class="de">Haut kann Temperaturen über 1000 °C nicht spüren.</span></button>
+      </div>
+      <div class="hint"><p>High temperature does not always mean a lot of thermal energy …</p><p class="de">Hohe Temperatur bedeutet nicht immer viel thermische Energie …</p></div>
+      <div class="explain"><p>Exactly! Very high temperature, but tiny thermal energy. (Still – don't test it!)</p><p class="de">Genau! Sehr hohe Temperatur, aber winzige thermische Energie. (Trotzdem – nicht ausprobieren!)</p></div>
+    </div>
+
+    <div class="task tb mc" data-k="r2" data-letter="O">
+      <span class="letter">O</span>
+      <h3>Riddle 2 · The pizza foil</h3>
+      <p>A pizza comes out of the oven (200 °C). It is covered with thin {aluminium foil|Alufolie}. A cook pulls off the foil quickly with her fingers. But nobody would touch the {baking tray|Backblech}! Why?</p>
+      <p class="de">Eine Pizza kommt aus dem Ofen (200 °C). Sie ist mit dünner Alufolie bedeckt. Eine Köchin zieht die Folie schnell mit den Fingern ab. Aber niemand würde das Backblech anfassen! Warum?</p>
+      <div class="opts">
+        <button class="opt">Aluminium foil never gets hot.<span class="de">Alufolie wird nie heiß.</span></button>
+        <button class="opt" data-ok>The thin foil has few particles and little thermal energy. The heavy tray has many particles and a lot of thermal energy.<span class="de">Die dünne Folie hat wenige Teilchen und wenig thermische Energie. Das schwere Blech hat viele Teilchen und viel thermische Energie.</span></button>
+        <button class="opt">The foil is shiny, so it is colder than 200 °C.<span class="de">Die Folie glänzt, deshalb ist sie kälter als 200 °C.</span></button>
+      </div>
+      <div class="hint"><p>Compare: how many particles are in the thin foil and in the heavy tray?</p><p class="de">Vergleiche: Wie viele Teilchen sind in der dünnen Folie und im schweren Blech?</p></div>
+      <div class="explain"><p>Right! Same temperature, but the tray has much more thermal energy to give to your fingers.</p><p class="de">Richtig! Gleiche Temperatur, aber das Blech hat viel mehr thermische Energie, die es an deine Finger abgeben kann.</p></div>
+    </div>
+
+    <div class="task tb mc" data-k="r3" data-letter="U">
+      <span class="letter">U</span>
+      <h3>Riddle 3 · The hot-water bottle</h3>
+      <p>Why do we fill a {hot-water bottle|Wärmflasche} with hot water and not with hot air?</p>
+      <p class="de">Warum füllen wir eine Wärmflasche mit heißem Wasser und nicht mit heißer Luft?</p>
+      <div class="opts">
+        <button class="opt">Water is cheaper than air.<span class="de">Wasser ist billiger als Luft.</span></button>
+        <button class="opt">Hot air is too heavy.<span class="de">Heiße Luft ist zu schwer.</span></button>
+        <button class="opt" data-ok>Water has many more particles. It stores much more thermal energy and keeps you warm for longer.<span class="de">Wasser hat viel mehr Teilchen. Es speichert viel mehr thermische Energie und hält dich länger warm.</span></button>
+      </div>
+      <div class="hint"><p>Think about our experiment: which one needed more energy to get warm?</p><p class="de">Denk an unser Experiment: Was brauchte mehr Energie, um warm zu werden?</p></div>
+      <div class="explain"><p>Yes! Water is an energy {store|Speicher}. Air would cool down very quickly.</p><p class="de">Ja! Wasser ist ein Energiespeicher. Luft würde sehr schnell abkühlen.</p></div>
+    </div>
+
+    <div class="task tb code" data-k="r4" data-letter="L" data-ans="2">
+      <span class="letter">L</span>
+      <h3>Riddle 4 · Two pots</h3>
+      <p>A {hot plate|Herdplatte} gives the same energy to two pots. Pot A has 1 litre of water. It gets 10 °C warmer. Pot B has 5 litres of water. How many °C warmer does pot B get?</p>
+      <p class="de">Eine Herdplatte gibt zwei Töpfen die gleiche Energie. Topf A hat 1 Liter Wasser. Er wird 10 °C wärmer. Topf B hat 5 Liter Wasser. Um wie viel °C wird Topf B wärmer?</p>
+      <div class="row"><input type="text" inputmode="decimal" id="r4-in" aria-label="answer in degrees"><b>°C</b><button class="btn" id="r4-go">Check</button></div>
+      <p class="fb" id="r4-fb"></p>
+      <div class="explain-c" hidden><p>Correct: 2 °C! Five times more particles share the same energy. Each particle gets only one fifth.</p><p class="de">Richtig: 2 °C! Fünfmal so viele Teilchen teilen sich die gleiche Energie. Jedes Teilchen bekommt nur ein Fünftel.</p></div>
+    </div>
+
+    <div class="task tb mc" data-k="r5" data-letter="E">
+      <span class="letter">E</span>
+      <h3>Riddle 5 · Tea or bathtub?</h3>
+      <p>A cup of tea is 80 °C. A full {bathtub|Badewanne} is 40 °C. Which one has more thermal energy?</p>
+      <p class="de">Eine Tasse Tee hat 80 °C. Eine volle Badewanne hat 40 °C. Was hat mehr thermische Energie?</p>
+      <div class="opts">
+        <button class="opt">the tea – it is hotter<span class="de">der Tee – er ist heißer</span></button>
+        <button class="opt" data-ok>the bathtub – it has many, many more particles<span class="de">die Badewanne – sie hat viel, viel mehr Teilchen</span></button>
+        <button class="opt">both have the same thermal energy<span class="de">beide haben gleich viel thermische Energie</span></button>
+      </div>
+      <div class="hint"><p>Temperature is “per particle”. Thermal energy is “all particles together”.</p><p class="de">Temperatur ist „pro Teilchen“. Thermische Energie ist „alle Teilchen zusammen“.</p></div>
+      <div class="explain"><p>Right! The tea is hotter, but the bathtub has far more thermal energy.</p><p class="de">Richtig! Der Tee ist heißer, aber die Badewanne hat viel mehr thermische Energie.</p></div>
+    </div>
+
+    <div class="task tb note" data-k="nb" data-p="5">
+      <h3>Super-profi bonus · The sauna bench</h3>
+      <p>In a sauna (90 °C) you can sit on the wooden bench. But a metal {nail|Nagel} in the same bench burns you! Wood and metal have the same temperature. Find a reason.</p>
+      <p class="de">In einer Sauna (90 °C) kannst du auf der Holzbank sitzen. Aber ein Metallnagel in derselben Bank verbrennt dich! Holz und Metall haben die gleiche Temperatur. Finde einen Grund.</p>
+      <p class="starter">I think the metal nail burns me, because</p>
+      <p class="de">Ich denke, der Metallnagel verbrennt mich, weil …</p>
+      <textarea id="nb" placeholder="… continue the sentence · Satz fortsetzen"></textarea>
+      <details><summary>Tip · Tipp</summary><p>Metal passes on its energy to your skin very fast. Wood passes it on very slowly.</p><p class="de">Metall gibt seine Energie sehr schnell an deine Haut weiter. Holz gibt sie nur sehr langsam weiter.</p></details>
+    </div>
+  </div>
+
+  <div class="safe">
+    <h3>The safe · Der Tresor</h3>
+    <p>Your letters (in riddle order):</p>
+    <div id="slots"><span>?</span><span>?</span><span>?</span><span>?</span><span>?</span></div>
+    <div class="row"><input type="text" id="safe-in" maxlength="8" aria-label="secret word"><button class="btn" id="safe-go">Open the safe</button><p id="safe-fb"></p></div>
+    <div id="safe-open" hidden>
+      <h3 style="color:var(--fl)">The safe is open – you are a physics profi!</h3>
+      <p><b>JOULE</b> – the joule (J) is the unit of energy. Every amount of thermal energy can be measured in joules.</p>
+      <p class="de" style="display:block">JOULE – das Joule (J) ist die Einheit der Energie. Jede Menge thermischer Energie kann man in Joule messen.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<style>
+footer{text-align:center;color:var(--mut);font-size:14px;padding:20px 16px 90px}
+#tip{position:fixed;z-index:70;background:var(--de);color:var(--bg);font-weight:700;padding:6px 12px;border-radius:8px;max-width:280px;font-size:16px;box-shadow:0 6px 18px #0004}
+.modal{position:fixed;inset:0;z-index:80;background:#000a;display:grid;place-items:center;padding:16px}
+.modal .box{background:var(--bg);color:var(--ink);border-radius:18px;padding:22px;width:min(560px,100%);max-height:86vh;overflow:auto}
+.modal .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#notes-list .ni{border-bottom:1px solid var(--line);padding:10px 0}
+#notes-list .ni b{color:var(--wa)}
+#tbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#1a1d21;color:#fff;padding:8px max(16px,4vw);display:none;flex-wrap:wrap;gap:8px;align-items:center}
+.teacher #tbar{display:flex}
+#tbar button{background:#2c3238;color:#fff;border-color:#4a525a;min-height:40px;padding:6px 12px}
+#tbar span{font-weight:700;margin-right:auto}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;background:var(--ok);color:#fff;font-weight:700;padding:12px 20px;border-radius:12px;box-shadow:0 8px 24px #0004}
+</style>
+<footer>Physics lab · Class 8 · Temperature and thermal energy</footer>
+
+<div id="tip" hidden></div>
+<div id="toast" hidden></div>
+
+<div class="modal" id="tmodal" hidden>
+  <div class="box">
+    <h3>Teacher access · Lehrerzugang</h3>
+    <p>Enter the teacher code. · Lehrercode eingeben.</p>
+    <input type="password" id="tcode" autocomplete="off" aria-label="teacher code">
+    <p id="tfb" style="color:var(--bad);margin:6px 0 0"></p>
+    <div class="row"><button class="btn" id="t-ok">Open</button><button id="t-cancel">Cancel</button></div>
+  </div>
+</div>
+
+<div class="modal" id="nmodal" hidden>
+  <div class="box">
+    <h3>My notes · Meine Notizen</h3>
+    <div id="notes-list"></div>
+    <div class="row"><button class="btn" id="n-copy">Copy all</button><button id="n-close">Close</button><span id="n-fb"></span></div>
+  </div>
+</div>
+
+<div id="tbar">
+  <span>Teacher mode · Lehrermodus: alle Teile offen</span>
+  <button id="t-sol">Show solutions</button>
+  <button id="t-reset">Reset progress on this device</button>
+  <button id="t-exit">Exit</button>
+</div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const KEY='airwater-kl8-v1',TCODE='physik8';
+const main=$('#main');
+main.innerHTML=main.innerHTML.replace(/\{([^|{}]+)\|([^{}]+)\}/g,(m,a,b)=>'<span class="w" tabindex="0" data-de="'+b+'">'+a+'</span>');
+
+const DEF=()=>({lv:1,part:1,unl:1,done:{},notes:{},dd:{},temps:{},poll:{},checks:{},r4:''});
+let S=DEF(),T=false;
+try{const ls=JSON.parse(localStorage.getItem(KEY)||'null');if(ls)S=Object.assign(DEF(),ls)}catch(e){}
+try{T=sessionStorage.getItem(KEY+'-t')==='1'}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const bi=(en,de)=>'<span>'+en+'</span><span class="de">'+de+'</span>';
+let toastT;
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,2600)}
+function done(k,v=true){if(!!S.done[k]===v)return;S.done[k]=v;save();refresh()}
+
+/* ---------- language level ---------- */
+function setLv(n){S.lv=n;document.body.classList.remove('lv1','lv2','lv3');document.body.classList.add('lv'+n);$$('.lv button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.lv===n));save()}
+$$('.lv button').forEach(b=>b.addEventListener('click',()=>setLv(+b.dataset.lv)));
+$$('.tb').forEach(tb=>{const b=document.createElement('button');b.className='detog';b.type='button';b.textContent='DE · Übersetzung';b.addEventListener('click',()=>tb.classList.toggle('open'));tb.prepend(b)});
+
+/* ---------- word tooltips ---------- */
+const tip=$('#tip');let cur=null;
+function showTip(el){tip.textContent=el.dataset.de;tip.hidden=false;const r=el.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;let x=Math.max(8,Math.min(innerWidth-tw-8,r.left+r.width/2-tw/2)),y=r.top-th-8;if(y<8)y=r.bottom+8;tip.style.left=x+'px';tip.style.top=y+'px';cur=el}
+function hideTip(){tip.hidden=true;cur=null}
+document.addEventListener('click',e=>{const w=e.target.closest('.w');if(w){if(cur===w&&!tip.hidden)hideTip();else showTip(w)}else hideTip()});
+document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const w=e.target.closest&&e.target.closest('.w');if(w)showTip(w)});
+document.addEventListener('pointerout',e=>{if(e.pointerType==='mouse'&&e.target.closest&&e.target.closest('.w'))hideTip()});
+document.addEventListener('focusin',e=>{if(e.target.classList&&e.target.classList.contains('w'))showTip(e.target)});
+addEventListener('scroll',hideTip,{passive:true});
+
+/* ---------- part 2 / 3 generated pictures ---------- */
+$$('svg[data-dots]').forEach(s=>{const n=+s.dataset.dots;let o='<rect class="bx" x="1" y="1" width="198" height="148" rx="10"/>';
+  if(n>20){for(let i=0;i<n;i++){const row=Math.floor(i/10),x=14+(i%10)*18+(row%2)*8,y=136-row*18;o+='<circle cx="'+x+'" cy="'+y+'" r="8"/>'}}
+  else{[[34,32],[150,42],[92,84],[42,118],[168,112],[118,22],[104,130]].slice(0,n).forEach(p=>o+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="8"/>')}
+  s.innerHTML=o});
+$$('[data-share]').forEach(el=>{const [n,e]=el.dataset.share.split(',').map(Number);el.innerHTML=Array.from({length:n},()=>'<span class="pt">'+'<i></i>'.repeat(e)+'</span>').join('')});
+
+/* ---------- notes ---------- */
+$$('.note').forEach(n=>{const k=n.dataset.k,ta=$('textarea',n);ta.value=S.notes[k]||'';
+  ta.addEventListener('input',()=>{S.notes[k]=ta.value;save();done(k,ta.value.trim().length>=5)})});
+
+/* ---------- part 1: table, timer, checklist ---------- */
+const num=id=>{const v=parseFloat(String(S.temps[id]||'').replace(',','.'));return isNaN(v)?null:v};
+function calcTable(){const r={};['a','w'].forEach(s=>{const a=num('t-'+s+'-0'),b=num('t-'+s+'-60');r[s]=(a!==null&&b!==null)?b-a:null;$('#d-'+s).textContent=r[s]===null?'–':(r[s]>=0?'+':'')+r[s].toFixed(1)+' °C'});
+  const m=Math.max(Math.abs(r.a||0),Math.abs(r.w||0),0.1);['a','w'].forEach(s=>{$('#bar-'+s).style.width=(r[s]===null?0:Math.abs(r[s])/m*100)+'%';$('#bv-'+s).textContent=r[s]===null?'':(r[s]>=0?'+':'')+r[s].toFixed(1)+' °C'});
+  done('table',r.a!==null&&r.w!==null)}
+$$('.ttab input').forEach(i=>{i.value=S.temps[i.id]||'';i.addEventListener('input',()=>{S.temps[i.id]=i.value;save();calcTable()})});
+let ac;function beep(f,d){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.25,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+const tm={s:0,id:null};
+function tmShow(){$('#tm-disp').textContent='0:'+String(tm.s).padStart(2,'0');const nx=Math.min(60,Math.ceil((tm.s+0.01)/15)*15);$('#tm-next').textContent=tm.s>=60?'Done! Write down the last values. · Fertig!':'Next reading: '+(tm.s%15===0?tm.s:nx)+' s';
+  $$('.ttab [data-c]').forEach(c=>c.classList.toggle('now',tm.id!==null||tm.s>0?+c.dataset.c===tm.s-tm.s%15:false))}
+function tmStop(){clearInterval(tm.id);tm.id=null;$('#tm-go').textContent=tm.s>=60?'Start timer':'Continue'}
+$('#tm-go').addEventListener('click',()=>{if(tm.id!==null){tmStop();return}if(tm.s>=60)tm.s=0;if(tm.s===0)beep(880,.2);$('#tm-go').textContent='Pause';
+  tm.id=setInterval(()=>{tm.s++;if(tm.s%15===0)beep(tm.s===60?660:880,tm.s===60?.7:.2);if(tm.s>=60)tmStop();tmShow()},1000);tmShow()});
+$('#tm-reset').addEventListener('click',()=>{tmStop();tm.s=0;$('#tm-go').textContent='Start timer';tmShow();$$('.ttab .now').forEach(c=>c.classList.remove('now'))});
+const cks=['c1','c2','c3','c4'];
+{const c5=$('#c5');c5.checked=!!S.checks.c5;c5.addEventListener('change',()=>{S.checks.c5=c5.checked;save();done('tidy',c5.checked)})}
+const NB='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="2" fill="#fff"/><path d="M9 3v18" stroke="#e2520f" stroke-width="1.6"/><path d="M11.5 8h6M11.5 11.5h6M11.5 15h4" stroke="#e2520f" stroke-width="1.4" stroke-linecap="round"/><path d="M3 7h3M3 12h3M3 17h3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>';
+$$('.copy').forEach(el=>{const b=document.createElement('span');b.className='cbadge';b.innerHTML=NB+'On your worksheet · Aufs Arbeitsblatt';const d=el.querySelector('.detog');if(d)d.after(b);else el.prepend(b)});
+cks.forEach(id=>{const c=$('#'+id);c.checked=!!S.checks[id];c.addEventListener('change',()=>{S.checks[id]=c.checked;save();done('check',cks.every(i=>S.checks[i]))})});
+
+/* ---------- drag & drop ---------- */
+let drag=null,sel=null;
+function rec(dd){const k=dd.dataset.k;S.dd[k]={};$$('.chip',dd).forEach(c=>{const z=c.closest('.zone');S.dd[k][c.dataset.i]=z?+z.dataset.i:-1});save()}
+function place(c,t){const dd=c.closest('.dd');if(!t||t.closest('.dd')!==dd||dd.classList.contains('solved'))return;
+  if(t.classList.contains('zone')&&(t.classList.contains('gap')||t.dataset.max==='1')){const ex=$('.chip',t);if(ex&&ex!==c)$('.pool',dd).appendChild(ex)}
+  t.appendChild(c);$$('.chip',dd).forEach(x=>x.classList.remove('good','bad'));$('.fb',dd).innerHTML='';rec(dd)}
+function unsel(){if(sel)sel.classList.remove('sel');sel=null}
+function markSolved(dd){dd.classList.add('solved');$$('.chip',dd).forEach(c=>{if(c.closest('.zone'))c.classList.add('good')});$('.fb',dd).innerHTML='<span class="ok">'+bi('Great – all correct!','Super – alles richtig!')+'</span>';$('.ddcheck',dd).disabled=true}
+function check(dd){let ok=0,need=0,bad=0,open=0;$$('.chip',dd).forEach(c=>{const z=c.closest('.zone'),k=c.dataset.k;c.classList.remove('good','bad');
+    if(k!=='x'){need++;if(z&&z.dataset.k===k){ok++;c.classList.add('good')}else if(z){bad++;c.classList.add('bad')}else open++}else if(z){bad++;c.classList.add('bad')}});
+  const fb=$('.fb',dd);
+  if(ok===need&&!bad){markSolved(dd);done(dd.dataset.k)}
+  else if(open&&!bad)fb.innerHTML='<span class="no">'+bi(ok+' of '+need+' correct. Place the other cards, too.',ok+' von '+need+' richtig. Lege auch die anderen Kärtchen ab.')+'</span>';
+  else fb.innerHTML='<span class="no">'+bi(ok+' of '+need+' correct. Red cards are in the wrong place – try again!',ok+' von '+need+' richtig. Rote Kärtchen liegen falsch – versuch es noch einmal!')+'</span>'}
+$$('.dd').forEach(dd=>{const k=dd.dataset.k,chips=$$('.chip',dd),zones=$$('.zone',dd),pool=$('.pool',dd);
+  chips.forEach((c,i)=>{c.dataset.i=i;c.tabIndex=0});zones.forEach((z,i)=>z.dataset.i=i);
+  const arr=chips.slice();for(let i=arr.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[arr[i],arr[j]]=[arr[j],arr[i]]}arr.forEach(c=>pool.appendChild(c));
+  const st=S.dd[k];if(st)Object.entries(st).forEach(([ci,zi])=>{if(zi>=0&&zones[zi]&&chips[ci])zones[zi].appendChild(chips[ci])});
+  if(S.done[k])markSolved(dd);
+  $('.ddcheck',dd).addEventListener('click',()=>check(dd))});
+function zoneAt(x,y){const el=document.elementFromPoint(x,y),z=el&&el.closest('.zone,.pool');return z&&drag&&z.closest('.dd')===drag.c.closest('.dd')?z:null}
+document.addEventListener('pointerdown',e=>{const c=e.target.closest('.chip');if(!c||e.button>0||c.closest('.dd.solved'))return;if(e.pointerType==='mouse')e.preventDefault();drag={c,x:e.clientX,y:e.clientY,m:false,id:e.pointerId}});
+document.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(!drag.m&&dx*dx+dy*dy>49){drag.m=true;unsel();const r=drag.c.getBoundingClientRect();drag.ox=drag.x-r.left;drag.oy=drag.y-r.top;const g=drag.c.cloneNode(true);g.classList.add('ghost');g.style.width=r.width+'px';document.body.appendChild(g);drag.g=g;drag.c.classList.add('lifted')}
+  if(drag.m){e.preventDefault();drag.g.style.left=(e.clientX-drag.ox)+'px';drag.g.style.top=(e.clientY-drag.oy)+'px';const z=zoneAt(e.clientX,e.clientY);$$('.zone.hl').forEach(x=>x!==z&&x.classList.remove('hl'));if(z&&z.classList.contains('zone'))z.classList.add('hl')}},{passive:false});
+function endDrag(e,cancel){if(!drag||e.pointerId!==drag.id)return;const d=drag;
+  if(d.m){const z=cancel?null:zoneAt(e.clientX,e.clientY);d.g.remove();d.c.classList.remove('lifted');$$('.zone.hl').forEach(x=>x.classList.remove('hl'));drag=null;if(z)place(d.c,z)}
+  else{drag=null;if(!cancel){if(sel===d.c)unsel();else{unsel();sel=d.c;sel.classList.add('sel')}}}}
+document.addEventListener('pointerup',e=>endDrag(e,false));
+document.addEventListener('pointercancel',e=>endDrag(e,true));
+document.addEventListener('click',e=>{if(e.target.closest('.chip'))return;const z=e.target.closest('.zone,.pool');if(z&&sel&&z.closest('.dd')===sel.closest('.dd')){place(sel,z);unsel()}});
+document.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const t=e.target;
+  if(t.classList&&t.classList.contains('chip')&&!t.closest('.dd.solved')){e.preventDefault();if(sel===t)unsel();else{unsel();sel=t;t.classList.add('sel')}}
+  else if(t.classList&&t.classList.contains('zone')&&sel){e.preventDefault();place(sel,t);unsel()}});
+
+/* ---------- multiple choice ---------- */
+$$('.mc').forEach(m=>{const k=m.dataset.k,poll=m.hasAttribute('data-poll'),opts=$$('.opt',m);
+  if(S.done[k]){m.classList.add('solved');if(poll&&opts[S.poll[k]])opts[S.poll[k]].classList.add('pick');else{const o=$('.opt[data-ok]',m);if(o)o.classList.add('good')}}
+  opts.forEach((o,i)=>o.addEventListener('click',()=>{if(m.classList.contains('solved'))return;
+    if(poll){S.poll[k]=i;o.classList.add('pick');m.classList.add('solved');done(k);return}
+    if(o.hasAttribute('data-ok')){o.classList.add('good');m.classList.add('solved');done(k);if(m.dataset.letter)toast('Letter '+m.dataset.letter+' found! · Buchstabe gefunden!')}
+    else{o.classList.add('bad');m.classList.add('tried')}}))});
+
+/* ---------- riddle 4 & safe ---------- */
+const r4=$('.code'),r4in=$('#r4-in');r4in.value=S.r4||'';
+function r4ok(){r4.classList.add('solved');$('.explain-c',r4).hidden=false;$('#r4-fb').textContent='';r4in.disabled=true;$('#r4-go').disabled=true}
+if(S.done.r4)r4ok();
+$('#r4-go').addEventListener('click',()=>{S.r4=r4in.value;save();const v=parseFloat(r4in.value.replace(',','.'));if(v===+r4.dataset.ans){r4ok();done('r4');toast('Letter L found! · Buchstabe gefunden!')}else $('#r4-fb').innerHTML='<span style="color:var(--bad)">'+bi('Not quite. Tip: 5 times more water shares the same energy.','Noch nicht. Tipp: 5-mal so viel Wasser teilt sich die gleiche Energie.')+'</span>'});
+function safeOpen(){$('#safe-open').hidden=false;$('#safe-in').value='JOULE';$('#safe-fb').textContent=''}
+if(S.done.safe)safeOpen();
+$('#safe-go').addEventListener('click',()=>{const v=$('#safe-in').value.trim().toUpperCase();if(v==='JOULE'){done('safe');safeOpen();toast('The safe is open! · Der Tresor ist offen!')}else $('#safe-fb').textContent=v.length<5?'Solve all five riddles first. · Löse zuerst alle fünf Rätsel.':'Wrong word – look at your letters again. · Falsches Wort – schau dir die Buchstaben noch einmal an.'});
+
+/* ---------- part 4: skin slider ---------- */
+const SK=[[0,'Warm – OK, like a warm bath (about 37–40 °C).','Warm – okay, wie ein warmes Bad (etwa 37–40 °C).','no danger',0],
+[45,'After longer contact: red skin and pain.','Nach längerem Kontakt: Hautrötung und Schmerzen.','after longer contact',1],
+[50,'After a few minutes: scalds.','Nach wenigen Minuten: Verbrühungen.','a few minutes',2],
+[52,"Children's thin skin can already get damaged.",'Die zarte Haut von Kindern kann schon geschädigt werden.','minutes – faster for children',3],
+[60,'After about 3 seconds: severe scalds for children.','Nach etwa 3 Sekunden: schwere Verbrühungen bei Kindern.','about 3 seconds (children)',4],
+[70,'A fraction of a second can be enough for deep burns.','Sekundenbruchteile können für tiefe Verbrennungen reichen.','less than 1 second',5]];
+const MC=['#2e9e5b','#9bbd2a','#e3b40f','#f08a12','#e5511a','#c3161c'];
+function sk(){const t=+$('#skT').value;let L=SK[0];SK.forEach(s=>{if(t>=s[0])L=s});$('#sk-T').textContent=t+' °C';$('#sk-T').style.color=MC[L[4]];$('#sk-txt').textContent=L[1];$('#sk-de').textContent=L[2];$('#sk-time').textContent='Time until skin damage · Zeit bis zum Hautschaden: '+L[3];$$('.meter i').forEach((m,i)=>m.style.background=i<=L[4]&&(L[4]>0||i===0)?MC[i]:'')}
+$('#skT').addEventListener('input',sk);sk();
+
+/* ---------- stepper, gating, finishing ---------- */
+function refresh(){document.body.classList.toggle('teacher',T);
+  if(!T)document.body.classList.remove('sol');
+  $$('[data-after]').forEach(el=>el.hidden=!(T||el.dataset.after.split(' ').every(k=>S.done[k])));
+  $$('#steps button').forEach(b=>{const p=+b.dataset.p;b.disabled=!T&&p>S.unl;b.classList.toggle('ok',p<S.unl);b.setAttribute('aria-current',p===S.part)});
+  $$('.req').forEach(el=>el.classList.toggle('isdone',!!S.done[el.dataset.k]));
+  $$('[data-letter]').forEach(el=>el.classList.toggle('isdone',!!S.done[el.dataset.k]));
+  const sl=$$('#slots span');$$('[data-letter]').forEach((el,i)=>{if(sl[i])sl[i].textContent=S.done[el.dataset.k]?el.dataset.letter:'?'})}
+function showPart(p,scroll){if(!T&&p>S.unl)return;S.part=p;$$('.part').forEach(s=>s.hidden=+s.dataset.p!==p);save();refresh();hideTip();
+  if(scroll)window.scrollTo({top:$('#steps').offsetTop,behavior:'smooth'})}
+$$('#steps button').forEach(b=>b.addEventListener('click',()=>showPart(+b.dataset.p,true)));
+$$('.finish').forEach(b=>b.addEventListener('click',()=>{const p=+b.dataset.p,sec=b.closest('.part'),out=$('.missing',b.parentElement);
+  const miss=$$('.req',sec).filter(el=>!S.done[el.dataset.k]);
+  if(miss.length){out.innerHTML='<b>Still to do · Noch zu erledigen:</b><ul>'+miss.map(m=>'<li>'+m.dataset.need+'</li>').join('')+'</ul>';return}
+  out.innerHTML='';S.unl=Math.max(S.unl,p+1);save();toast('Part '+(p+1)+' unlocked! · Teil '+(p+1)+' freigeschaltet!');showPart(p+1,true)}));
+
+/* ---------- teacher access ---------- */
+let clicks=[];
+$('#logo').addEventListener('click',()=>{const n=Date.now();clicks=clicks.filter(t=>n-t<4000);clicks.push(n);
+  if(clicks.length>=5){clicks=[];if(T)return;$('#tmodal').hidden=false;$('#tcode').value='';$('#tfb').textContent='';$('#tcode').focus()}});
+function tLogin(){if($('#tcode').value.trim().toLowerCase()===TCODE){T=true;try{sessionStorage.setItem(KEY+'-t','1')}catch(e){}$('#tmodal').hidden=true;refresh();toast('Teacher mode on · Lehrermodus an')}else $('#tfb').textContent='Wrong code · Falscher Code'}
+$('#t-ok').addEventListener('click',tLogin);
+$('#tcode').addEventListener('keydown',e=>{if(e.key==='Enter')tLogin()});
+$('#t-cancel').addEventListener('click',()=>$('#tmodal').hidden=true);
+$('#t-sol').addEventListener('click',()=>{const on=document.body.classList.toggle('sol');$('#t-sol').textContent=on?'Hide solutions':'Show solutions'});
+let rs=0;
+$('#t-reset').addEventListener('click',()=>{if(!rs){rs=1;$('#t-reset').textContent='Click again to delete all progress';setTimeout(()=>{rs=0;$('#t-reset').textContent='Reset progress on this device'},4000);return}
+  S=DEF();save();location.reload()});
+$('#t-exit').addEventListener('click',()=>{T=false;try{sessionStorage.removeItem(KEY+'-t')}catch(e){}if(S.part>S.unl)S.part=S.unl;showPart(S.part)});
+
+/* ---------- notes overview ---------- */
+function noteData(){return $$('.note').map(n=>({p:n.dataset.p,s:$('.starter',n).textContent,t:(S.notes[n.dataset.k]||'').trim()}))}
+$('#notes-btn').addEventListener('click',()=>{const L=$('#notes-list');L.innerHTML='';
+  noteData().forEach(d=>{const el=document.createElement('div');el.className='ni';const b=document.createElement('b');b.textContent='Part '+d.p+': ';const s=document.createElement('span');s.textContent=d.s+' '+(d.t||'…');el.append(b,s);L.append(el)});
+  $('#n-fb').textContent='';$('#nmodal').hidden=false});
+$('#n-close').addEventListener('click',()=>$('#nmodal').hidden=true);
+$('#n-copy').addEventListener('click',()=>{const txt=noteData().map(d=>'Part '+d.p+': '+d.s+' '+(d.t||'…')).join('\n');
+  navigator.clipboard.writeText(txt).then(()=>$('#n-fb').textContent='Copied! · Kopiert!',()=>$('#n-fb').textContent='Copy is blocked here. · Kopieren ist hier blockiert.')});
+$$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.hidden=true}));
+
+/* ---------- particle simulations ---------- */
+class Box{constructor(cv,n,liq,r,skin){Object.assign(this,{cv,n,liq,r,skin:skin||0,ps:[],sp:[],fx:[],hits:0,acc:0,w:0,h:0})}
+  fit(){const w=this.cv.clientWidth,h=this.cv.clientHeight;if(!w||(w===this.w&&h===this.h))return;const d=devicePixelRatio||1;this.cv.width=w*d;this.cv.height=h*d;this.w=w;this.h=h;this.c=this.cv.getContext('2d');this.c.setTransform(d,0,0,d,0,0);this.seed()}
+  seed(){const W=this.w,H=this.h-this.skin,r=this.r;this.ps=[];
+    if(this.liq){const cols=Math.max(1,Math.round(Math.sqrt(this.n*W/H))),rows=Math.ceil(this.n/cols);for(let i=0;i<this.n;i++)this.ps.push({x:(i%cols+.5)*W/cols,y:H-(Math.floor(i/cols)+.5)*H/rows,a:Math.random()*6.283})}
+    else for(let i=0;i<this.n;i++)this.ps.push({x:r+Math.random()*(W-2*r),y:r+Math.random()*(H-2*r),a:Math.random()*6.283})}
+  step(dt,v,heat){const W=this.w,H=this.h-this.skin,r=this.r;
+    for(const p of this.ps){if(this.liq)p.a+=(Math.random()-.5)*28*dt;p.x+=Math.cos(p.a)*v*dt;p.y+=Math.sin(p.a)*v*dt;
+      if(p.x<r){p.x=r;p.a=Math.PI-p.a}else if(p.x>W-r){p.x=W-r;p.a=Math.PI-p.a}
+      if(p.y<r){p.y=r;p.a=-p.a}else if(p.y>H-r){p.y=H-r;p.a=-p.a;if(this.skin&&heat){this.hits++;this.fx.push({x:p.x,l:1})}}}
+    if(heat&&!this.skin){this.acc+=dt*4;while(this.acc>=1){this.acc--;this.sp.push({x:10+Math.random()*(W-20),y:this.h-2,l:1})}}
+    this.sp.forEach(s=>{s.y-=70*dt;s.l-=dt*.9});this.sp=this.sp.filter(s=>s.l>0);this.fx.forEach(f=>f.l-=dt*2.5);this.fx=this.fx.filter(f=>f.l>0)}
+  draw(col){const c=this.c;if(!c)return;c.clearRect(0,0,this.w,this.h);
+    if(this.skin){c.fillStyle='#f0b29c';c.fillRect(0,this.h-this.skin,this.w,this.skin);c.fillStyle='#8a4a36';c.font='12px sans-serif';c.fillText('skin · Haut',8,this.h-3)}
+    c.fillStyle=col;for(const p of this.ps){c.beginPath();c.arc(p.x,p.y,this.r,0,6.283);c.fill()}
+    for(const s of this.sp){c.fillStyle='rgba(245,180,0,'+s.l.toFixed(2)+')';c.beginPath();c.arc(s.x,s.y,3.5,0,6.283);c.fill()}
+    for(const f of this.fx){c.fillStyle='rgba(255,200,0,'+f.l.toFixed(2)+')';c.beginPath();c.arc(f.x,this.h-this.skin,4+8*(1-f.l),0,6.283);c.fill()}}}
+const tcol=T0=>{const k=Math.max(0,Math.min(1,(T0-20)/40)),a=[47,125,225],b=[229,59,26];return 'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*k)).join(',')+')'};
+const E0=10,K=40/7.5,spd=e=>32*Math.pow(e/E0,1.6);
+const s1={t:0,run:false,A:new Box($('#cvA'),8,false,8),W:new Box($('#cvW'),64,true,7)};
+const s2={t:0,run:false,A:new Box($('#cvS'),8,false,8,16),W:new Box($('#cvH'),64,true,7,16)};
+const setTxt=(id,v)=>{const el=$('#'+id);if(el.textContent!==v)el.textContent=v};
+function s1read(){const add=s1.t,v={a:{T:20+add/8*K,E:8*E0+add,p:E0+add/8},w:{T:20+add/64*K,E:64*E0+add,p:E0+add/64}};
+  ['a','w'].forEach(s=>{const o=v[s];setTxt(s+'-T',o.T.toFixed(1)+' °C');$('#'+s+'-th').style.height=(o.T/70*100)+'%';
+    setTxt(s+'-v1',add.toFixed(0));$('#'+s+'-b1').style.width=(add/60*100)+'%';
+    setTxt(s+'-v2',o.E.toFixed(0));$('#'+s+'-b2').style.width=(o.E/700*100)+'%';
+    setTxt(s+'-v3',o.p.toFixed(1));$('#'+s+'-b3').style.width=(o.p/17.5*100)+'%'});return v}
+$('#s1-go').addEventListener('click',()=>{if(s1.t>=60)return;s1.run=!s1.run;$('#s1-go').textContent=s1.run?'Pause':'Light the candles';$$('#col-a,#col-w').forEach(c=>c.classList.toggle('on',s1.run))});
+$('#s1-reset').addEventListener('click',()=>{s1.t=0;s1.run=false;$('#s1-go').textContent='Light the candles';$('#s1-go').disabled=false;$$('#col-a,#col-w').forEach(c=>c.classList.remove('on'));s1.A.sp=[];s1.W.sp=[]});
+const skinMsg=(t,d)=>d!=null?'DANGER: scald after '+d.toFixed(2)+' s! · GEFAHR: Verbrühung nach '+d.toFixed(2).replace('.',',')+' s!':t<38?'OK':t<44?'warm – OK · warm – okay':'hot – ouch! · heiß – autsch!';
+const s2clear=()=>{s2.t=0;[s2.A,s2.W].forEach(b=>{b.hits=0;b.lh=0;b.sk=33;b.dng=null;b.fx=[]})};s2clear();
+$('#s2-go').addEventListener('click',()=>{if(s2.t>=10)s2clear();s2.run=!s2.run;$('#s2-go').textContent=s2.run?'Pause':'Start: 1 second in slow motion'});
+$('#s2-reset').addEventListener('click',()=>{s2clear();s2.run=false;$('#s2-go').textContent='Start: 1 second in slow motion'});
+let last=performance.now();
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+  if($('#sim1').offsetParent){s1.A.fit();s1.W.fit();
+    if(s1.run){s1.t=Math.min(60,s1.t+dt*4);if(s1.t>=60){s1.run=false;$('#s1-go').textContent='Finished · Fertig';$('#s1-go').disabled=true;$$('#col-a,#col-w').forEach(c=>c.classList.remove('on'));done('sim1')}}
+    const v=s1read();setTxt('s1-t',Math.floor(s1.t)+' s');
+    s1.A.step(dt,spd(v.a.p),s1.run);s1.W.step(dt,spd(v.w.p),s1.run);s1.A.draw(tcol(v.a.T));s1.W.draw(tcol(v.w.T))}
+  if($('#sim2').offsetParent){s2.A.fit();s2.W.fit();
+    const st=s2.run?Math.min(dt,10-s2.t):0;
+    s2.A.step(dt,110,s2.run);s2.W.step(dt,110,s2.run);s2.A.draw('rgb(229,59,26)');s2.W.draw('rgb(229,59,26)');
+    if(s2.run){s2.t+=st;[s2.A,s2.W].forEach(b=>{b.sk=Math.min(70,b.sk+(b.hits-b.lh)*1.2-0.4*(b.sk-33)*st);b.lh=b.hits;if(b.sk>=50&&b.dng==null)b.dng=s2.t/10});
+      if(s2.t>=10){s2.run=false;$('#s2-go').textContent='Again · Nochmal';done('sim2')}}
+    setTxt('s2-t',(s2.t/10).toFixed(2)+' s');$('#s2-real').hidden=!S.done.sim2;
+    [['S',s2.A],['H',s2.W]].forEach(([id,b])=>{const t=b.sk;setTxt(id+'-h',String(b.hits));setTxt(id+'-T',t.toFixed(0)+' °C');$('#'+id+'-b').style.width=((t-33)/37*100)+'%';setTxt(id+'-msg',skinMsg(t,b.dng));$('#'+id+'-msg').style.color=t<44&&b.dng==null?'var(--ok)':'var(--bad)'})}
+  requestAnimationFrame(loop)}
+
+/* ---------- start ---------- */
+function start(){
+  if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>({S}));
+  init()}
+function init(){setLv(S.lv||1);
+  $$('.note').forEach(n=>{$('textarea',n).value=S.notes[n.dataset.k]||''});
+  $$('.ttab input').forEach(i=>i.value=S.temps[i.id]||'');cks.forEach(id=>$('#'+id).checked=!!S.checks[id]);calcTable();
+  if(!T&&S.part>S.unl)S.part=S.unl;showPart(S.part||1,false);requestAnimationFrame(loop)}
+const H=window.claude&&window.claude.hot;
+if(H&&H.ready)H.ready(start);else start(H&&H.data||{});
+}
+</script>
+</body>
+</html>
